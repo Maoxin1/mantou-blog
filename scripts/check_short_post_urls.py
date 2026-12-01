@@ -44,12 +44,21 @@ def main() -> int:
     slugs: set[str] = set()
     checked = 0
 
-    for source in sorted(POSTS_DIR.glob("*.md")):
+    sources = list(sorted(POSTS_DIR.glob("*.md")))
+    for sub in sorted(POSTS_DIR.iterdir()):
+        if sub.is_dir() and re.fullmatch(r"\d{4}-\d{2}-\d{2}", sub.name):
+            bundle_index = sub / "index.md"
+            if bundle_index.is_file():
+                sources.append(bundle_index)
+
+    for source in sources:
         text = source.read_text(encoding="utf-8")
         try:
             fields = parse_front_matter(text)
         except ValueError as error:
             issues.append(f"{source.relative_to(ROOT)}: {error}")
+            continue
+        if fields.get("draft") is True:
             continue
         slug = str(fields.get("slug", ""))
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) or len(slug) > 32:
@@ -63,7 +72,7 @@ def main() -> int:
         checked += 1
 
         aliases = legacy_aliases(fields)
-        if not aliases:
+        if source.name != "index.md" and not aliases:
             issues.append(f"{source.relative_to(ROOT)}: missing valid legacy /posts/.../ alias")
 
         output = PUBLIC_DIR / "p" / slug / "index.html"
