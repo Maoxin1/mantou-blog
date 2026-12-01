@@ -1,0 +1,46 @@
+{{- $support := .Site.Params.support | default dict -}}
+{{- if $support.enable -}}
+{{- $cryptoNetwork := $support.cryptoNetwork | default "BTC / USDT" -}}
+{{- $cryptoAddress := $support.cryptoAddress | default "" -}}
+{{- $qrImage := $support.qrImage | default "" -}}
+{{- $qrLabel := $support.qrLabel | default (T "supportQrAlt") -}}
+{{- $externalURL := $support.externalURL | default "" -}}
+{{- $externalLabel := $support.externalLabel | default (T "supportExternalDefault") -}}
+{{- if and $externalURL (not (hasPrefix $externalURL "https://")) -}}{{ errorf "params.support.externalURL must use HTTPS" }}{{- end -}}
+{{- $hasChannel := or $cryptoAddress $qrImage $externalURL -}}
+<aside class="reader-support" id="support" data-reader-support data-pagefind-ignore aria-labelledby="reader-support-title">
+  <div class="reader-support__intro">
+    <h2 id="reader-support-title">{{ T "supportTitle" }}</h2>
+    <p>{{ T "supportLead" }}</p>
+  </div>
+  <details class="reader-support__drawer" data-support-drawer>
+    <summary class="reader-support__trigger">{{ T "supportButton" }}</summary>
+    <div class="reader-support__panel">
+      {{- if $cryptoAddress -}}
+      <div class="reader-support__crypto" data-support-crypto>
+        <span class="reader-support__network">{{ $cryptoNetwork }}</span>
+        <code class="reader-support__address" data-support-address>{{ $cryptoAddress }}</code>
+        <button type="button" class="reader-support__copy" data-support-copy data-copy-default="{{ T "supportCopyAddress" }}" data-copy-done="{{ T "supportCopied" }}">{{ T "supportCopyAddress" }}</button>
+        <span class="reader-support__status" data-support-status role="status" aria-live="polite"></span>
+      </div>
+      {{- $supportScript := resources.FromString "js/reader-support.js" (readFile "static/js/reader-support.js") | fingerprint "sha256" -}}
+      <script type="module" src="{{ $supportScript.RelPermalink }}"></script>
+      {{- end -}}
+      {{- if $qrImage -}}
+      <figure class="reader-support__qr">
+        <img src="{{ $qrImage | relURL }}" alt="{{ $qrLabel }}" width="200" height="200" loading="lazy" decoding="async">
+        <figcaption>{{ $qrLabel }}</figcaption>
+      </figure>
+      {{- end -}}
+      {{- if $externalURL -}}
+      <p class="reader-support__external">
+        <a href="{{ $externalURL | safeURL }}" target="_blank" rel="noopener">{{ $externalLabel }} <span aria-hidden="true">→</span></a>
+      </p>
+      {{- end -}}
+      {{- if not $hasChannel -}}
+      <p class="reader-support__pending" data-support-pending>{{ T "supportPendingHint" }}</p>
+      {{- end -}}
+    </div>
+  </details>
+</aside>
+{{- end -}}

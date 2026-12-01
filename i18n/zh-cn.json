@@ -515,6 +515,30 @@
   "feedbackPrivacy": {
     "other": "无需注册；昵称和留言会公开，邮箱可不填。评论审核后显示。打开时会连接本站评论服务。"
   },
+  "supportTitle": {
+    "other": "支持与赞赏"
+  },
+  "supportLead": {
+    "other": "如果这里的记录或小工具帮到了你，欢迎按心意支持我继续独立写作与开发。"
+  },
+  "supportButton": {
+    "other": "赞赏 / 支持作者"
+  },
+  "supportQrAlt": {
+    "other": "扫码赞赏支持 mantou"
+  },
+  "supportCopyAddress": {
+    "other": "复制地址"
+  },
+  "supportCopied": {
+    "other": "已复制"
+  },
+  "supportExternalDefault": {
+    "other": "前往赞助页面"
+  },
+  "supportPendingHint": {
+    "other": "链上收款地址（BTC / USDT）即将补充；眼下若想交流或合作，也欢迎直接通过邮件联系我。"
+  },
   "gardenKicker": {
     "other": "DIGITAL GARDEN / 生活 · 阅读 · 实践"
   },
