@@ -40,7 +40,11 @@ test('production overlay disables Waline comments while keeping mailto and expan
       assert.match(html, /mailto:2114206091@qq\.com/, route);
       assert.match(html, /data-reader-support/, route);
       assert.match(html, /data-support-drawer/, route);
-      assert.match(html, /data-support-pending/, route);
+      assert.match(html, /data-support-crypto/, route);
+      assert.match(html, /0x0ebE488017Cc8b46708b5546C379CBb4DAD895A5/, route);
+      assert.match(html, /\/images\/support\/usdt-erc20-qr\.jpg/, route);
+      assert.match(html, /\/js\/reader-support\.[a-f0-9]+\.js/, route);
+      assert.doesNotMatch(html, /data-support-pending/, route);
     }
   } finally {
     rmSync(destination, { recursive: true, force: true });

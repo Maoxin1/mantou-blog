@@ -153,10 +153,10 @@ buildFuture = false
 # 亦可按需补充 qrImage（二维码静态路径）或 externalURL（须 https://）。
 [params.support]
   enable = true
-  cryptoNetwork = "BTC / USDT"
-  cryptoAddress = ""
-  qrImage = ""
-  qrLabel = ""
+  cryptoNetwork = "USDT (ERC-20 / Ethereum)"
+  cryptoAddress = "0x0ebE488017Cc8b46708b5546C379CBb4DAD895A5"
+  qrImage = "/images/support/usdt-erc20-qr.jpg"
+  qrLabel = "USDT (ERC-20) 收款码"
   externalURL = ""
   externalLabel = ""
 
