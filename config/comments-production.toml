@@ -1,4 +1,4 @@
-# Explicit release overlay; default hugo.toml remains feedback-disabled.
+# Public comments retired (2026-12-01); private email feedback remains enabled.
 [params.feedback]
-serverURL = "https://mantou-comments.vercel.app"
+serverURL = ""
 reactions = false

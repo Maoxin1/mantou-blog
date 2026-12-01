@@ -143,10 +143,22 @@ buildFuture = false
 [params.follow]
   followitAction = "https://api.follow.it/subscription-form/eVdkdTJYM2plUTN1UzFvVkdnUlFsVHRkclJVWTBhQXJZSHllNW5kb3RJbUtSbEI1UWN4bkp0SE1MUDBFbWFFY0RFU2g2WUh0cmtUV2l6VzlOdC9KRThIWDFlUFh3K2JLcVhRdWNRL3RiMVR2MG44YWF6RE5qb0hFbkwvVWcveHl8WVFZQzNaaXhxRm95bzArY3VVVzVlTDB0MUtkTy9keWpFN1k4N3R3RWhmRT0=/8"
 
-# 邮件反馈始终可用。完成 Waline 服务部署与真实收发验收后，再填入公开 HTTPS 地址。
+# 邮件反馈始终可用；公开评论已于 2026-12-01 停用（config/comments-production.toml 同步置空）。
 # 留空时不展示点赞计数或评论表单，也不向第三方发送访客数据。
 [params.feedback]
   serverURL = ""
+
+# 赞赏与支持入口（简洁折叠卡片，以链上加密货币地址为主收款口）。
+# 后续填入 cryptoAddress（如 BTC / USDT 地址）后即自动渲染地址与一键复制按钮；
+# 亦可按需补充 qrImage（二维码静态路径）或 externalURL（须 https://）。
+[params.support]
+  enable = true
+  cryptoNetwork = "BTC / USDT"
+  cryptoAddress = ""
+  qrImage = ""
+  qrLabel = ""
+  externalURL = ""
+  externalLabel = ""
 
 # 站内搜索改用 Pagefind（页面见 /search/，需配套 Cloudflare 构建命令）；停用主题自带 Lunr
 [params.search]

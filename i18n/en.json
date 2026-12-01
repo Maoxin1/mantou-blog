@@ -515,6 +515,30 @@
   "feedbackPrivacy": {
     "other": "No registration required. Your name and comment will be public; email is optional. Comments appear after approval. Opening this area connects to the comment service."
   },
+  "supportTitle": {
+    "other": "Support this work"
+  },
+  "supportLead": {
+    "other": "If a note or small tool here saved you time, you can support independent writing and maintenance."
+  },
+  "supportButton": {
+    "other": "Tip / Support mantou"
+  },
+  "supportQrAlt": {
+    "other": "Scan QR code to support mantou"
+  },
+  "supportCopyAddress": {
+    "other": "Copy address"
+  },
+  "supportCopied": {
+    "other": "Copied"
+  },
+  "supportExternalDefault": {
+    "other": "Open support page"
+  },
+  "supportPendingHint": {
+    "other": "On-chain crypto address (BTC / USDT) is being configured; feel free to reach out via email in the meantime."
+  },
   "gardenKicker": {
     "other": "DIGITAL GARDEN / LIFE · READING · PRACTICE"
   },
