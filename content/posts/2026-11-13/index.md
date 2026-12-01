@@ -2,7 +2,7 @@
 title: "第一次用 Codex：从改一个小功能开始"
 date: 2026-11-13
 slug: codex-first-small-change
-draft: true
+draft: false
 lastmod: 2026-11-15
 description: "用一个能直接打开的小清单，练习向 AI 说清要求、做出改动、亲自检查。"
 tags: ["AI", "Codex", "工程思维"]
