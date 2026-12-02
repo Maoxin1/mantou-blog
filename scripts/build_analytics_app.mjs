@@ -4,7 +4,7 @@ import { pathToFileURL } from 'node:url';
 
 const root = path.resolve(import.meta.dirname, '..');
 export const APP_ORIGIN = 'https://mantou-blog-data.pages.dev';
-export const BLOG_ORIGIN = 'https://mantou-blog.pages.dev';
+export const BLOG_ORIGIN = 'https://blog.bymantou.com';
 
 // Package only the already-built analytics assets and backend. The independent
 // app must not publish the blog, its service worker, or private local files.
@@ -29,7 +29,7 @@ export function buildAnalyticsApp(source = path.join(root, 'public'), output = p
   }
   fs.writeFileSync(path.join(output, '_redirects'), '/ /admin/analytics/ 302\n');
   fs.writeFileSync(path.join(output, '_headers'), '/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: DENY\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), geolocation=(), microphone=()\n\n/admin/*\n  Cache-Control: no-store\n\n/version.json\n  Cache-Control: no-store\n');
-  return { origin: APP_ORIGIN, sourceSite: 'mantou-blog.pages.dev', startUrl: start.href, output };
+  return { origin: APP_ORIGIN, sourceSite: 'blog.bymantou.com', startUrl: start.href, output };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {

@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const siteURL = 'https://mantou-blog.pages.dev';
+const siteURL = 'https://blog.bymantou.com';
 const fallbackImage = `${siteURL}/images/mantou-social.jpg`;
 
 const pages = [

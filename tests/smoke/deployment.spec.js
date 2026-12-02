@@ -27,7 +27,7 @@ test('正式域名的关键路径与资源可以访问', async ({ page }) => {
     await expect(page.locator(route.marker)).toBeVisible();
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       'href',
-      /^https:\/\/mantou-blog\.pages\.dev\//,
+      /^https:\/\/blog\.bymantou\.com\//,
     );
   }
 });
@@ -39,7 +39,7 @@ test('正式英文搜索和语言切换可以使用', async ({ page }) => {
   await expect(result).toHaveAttribute('href', /\/en\//);
   await page.goto('/en/p/20260803/');
   await page.locator('.language-switch:visible').getByRole('link', { name: '中文' }).click();
-  await expect(page).toHaveURL('https://mantou-blog.pages.dev/p/20260803/');
+  await expect(page).toHaveURL('https://blog.bymantou.com/p/20260803/');
 });
 
 test('正式搜索可以找到并打开代表作品', async ({ page }) => {
@@ -62,7 +62,7 @@ test('公开案例链接指向的清单工作区仍可进入填写与下载流�
   test.setTimeout(60_000);
   await page.goto('/works/mantou-checklist-pwa/', { waitUntil: 'domcontentloaded' });
   const artifact = page.locator('.work-detail__actions .portfolio-button--primary');
-  await expect(artifact).toHaveAttribute('href', 'https://mantou-checklist.pages.dev/editor');
+  await expect(artifact).toHaveAttribute('href', 'https://dca.bymantou.com/editor');
   const artifactURL = process.env.SMOKE_ARTIFACT_URL || await artifact.getAttribute('href');
   const response = await page.goto(artifactURL, { waitUntil: 'domcontentloaded' });
 

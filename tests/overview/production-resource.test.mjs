@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { checkUncachedResource } from '../helpers/production-resource.cjs';
 
-const base = 'https://mantou-blog.pages.dev';
-const login = 'https://frosty-fire-be92.cloudflareaccess.com/cdn-cgi/access/login/mantou-blog.pages.dev';
+const base = 'https://blog.bymantou.com';
+const login = 'https://frosty-fire-be92.cloudflareaccess.com/cdn-cgi/access/login/blog.bymantou.com';
 const response = (status, headers) => ({ status: () => status, ok: () => status >= 200 && status < 300, headers: () => headers });
 
 test('TM-OVW-010 smoke inspects the protected origin response instead of following its login redirect', async () => {

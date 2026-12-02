@@ -61,7 +61,7 @@ def main() -> int:
                 'data-home-featured-work',
                 'data-analytics-loader',
                 'location.hostname',
-                'mantou-blog.pages.dev',
+                'blog.bymantou.com',
             ),
             issues,
         )
@@ -94,7 +94,7 @@ def main() -> int:
                 'data-case-map',
                 'data-verification-matrix',
                 'work-detail__toc',
-                'https://mantou-checklist.pages.dev/editor',
+                'https://dca.bymantou.com/editor',
                 'https://github.com/Maoxin1/mantou-checklist',
             ),
             issues,
@@ -119,7 +119,7 @@ def main() -> int:
             pages["RSS feed"],
             (
                 "每天三件事：可离线使用的行动记录工具",
-                "https://mantou-blog.pages.dev/works/mantou-checklist-pwa/",
+                "https://blog.bymantou.com/works/mantou-checklist-pwa/",
             ),
             issues,
         )

@@ -9,7 +9,7 @@ test('TM-OVW-011 home-screen identity launches private analytics without replaci
   const html = readFileSync(resolve(root, 'static/admin/analytics/index.html'), 'utf8');
   const link = html.match(/<link\b[^>]*rel="manifest"[^>]*href="([^"]+)"/);
   assert.ok(link, 'the analytics page must advertise its own installable app manifest');
-  const base = new URL('https://mantou-blog.pages.dev/admin/analytics/');
+  const base = new URL('https://blog.bymantou.com/admin/analytics/');
   const manifestUrl = new URL(link[1], base);
   assert.equal(manifestUrl.origin, base.origin);
   assert.ok(!manifestUrl.pathname.startsWith('/admin/'), 'non-sensitive install metadata stays outside private Access routes');

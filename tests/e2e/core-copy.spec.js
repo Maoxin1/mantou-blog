@@ -98,7 +98,7 @@ test('关注页准确说明两种送达方式及第三方边界', async ({ page 
   );
   await expect(follow.getByRole('button', { name: /复制 RSS 地址/ })).toHaveAttribute(
     'data-feed-url',
-    'https://mantou-blog.pages.dev/index.xml',
+    'https://blog.bymantou.com/index.xml',
   );
 
   const feed = await page.evaluate(async () => {

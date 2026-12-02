@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readOverview } from '../../functions/_lib/provider.mjs';
 const env = { ANALYTICS_API_TOKEN: 'fixture-not-real', ANALYTICS_ACCOUNT_ID: 'a'.repeat(32),
-  ANALYTICS_SITE_TAG: 'b'.repeat(32), ANALYTICS_HOST: 'mantou-blog.pages.dev' };
+  ANALYTICS_SITE_TAG: 'b'.repeat(32), ANALYTICS_HOST: 'blog.bymantou.com' };
 const now = Date.parse('2026-10-09T00:00:00Z');
 const row = (count = 26, visits = 10) => ({ count, sum: { visits }, avg: { sampleInterval: 1 } });
 function mock(result) {
@@ -10,7 +10,7 @@ function mock(result) {
     assert.equal(url, 'https://api.cloudflare.com/client/v4/graphql');
     const query = JSON.parse(init.body).query;
     assert.ok(query.includes('siteTag: "' + env.ANALYTICS_SITE_TAG + '"'));
-    assert.ok(query.includes('requestHost: "mantou-blog.pages.dev"'));
+    assert.ok(query.includes('requestHost: "blog.bymantou.com"'));
     assert.equal(init.headers.Authorization, 'Bearer fixture-not-real');
     return new Response(JSON.stringify({ data: { viewer: { accounts: [result(query)] } } }), { headers: { 'Content-Type': 'application/json' } });
   };

@@ -16,7 +16,7 @@ hypothesis: "如果将编辑器安装为 PWA，并让启动地址与缓存路由
 constraints: "不增加账号、云同步和复杂配置；继续保持单页、低操作成本与本地数据边界。"
 decision: "统一安装入口与 Cloudflare 路由，并让自动化测试模拟正式部署环境，再用真实手机复验。"
 outcome: "V1 完成可安装与离线使用；V2 以阅读与思考分钟、训练状态、日记状态 3 个事实汇总当前周进度，下载 1080 × 1536 PNG，并支持有限个性化。"
-artifact_url: "https://mantou-checklist.pages.dev/editor"
+artifact_url: "https://dca.bymantou.com/editor"
 artifact_language: "zh-cn"
 source_url: "https://github.com/Maoxin1/mantou-checklist"
 evidence: "V1 在真实 Android 手机上完成 5 项验收；2026-10-05 在正式域名通过新版浏览器检查，覆盖填写、自动保存、JSON 备份恢复、1080 × 1536 PNG 与离线使用。"
@@ -76,7 +76,7 @@ featured: true
 - 实时生成 1080 × 1536 清单预览；
 - 支持 PNG 下载、JSON 备份和离线使用。
 
-你可以[在线打开编辑器](https://mantou-checklist.pages.dev/editor)，也可以在 [GitHub 仓库](https://github.com/Maoxin1/mantou-checklist)查看源码、测试和使用说明。
+你可以[在线打开编辑器](https://dca.bymantou.com/editor)，也可以在 [GitHub 仓库](https://github.com/Maoxin1/mantou-checklist)查看源码、测试和使用说明。
 
 V1 先用自动化检查启动入口、独立显示模式、自动保存、备份恢复、图片尺寸和离线下载；随后在真实 Android 手机上逐项验收：
 

@@ -8,8 +8,8 @@ test('语言切换在桌面与手机保留当前文章，中文地址不变', as
     await expect(page).toHaveURL(/\/en\/p\/20260803\/$/);
     await expect(page.locator('html')).toHaveAttribute('lang', 'en');
     await expect(page.locator('h1')).toContainText('answers get cheaper');
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://mantou-blog.pages.dev/en/p/20260803/');
-    await expect(page.locator('link[rel="alternate"][hreflang="zh-cn"]')).toHaveAttribute('href', 'https://mantou-blog.pages.dev/p/20260803/');
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://blog.bymantou.com/en/p/20260803/');
+    await expect(page.locator('link[rel="alternate"][hreflang="zh-cn"]')).toHaveAttribute('href', 'https://blog.bymantou.com/p/20260803/');
     await page.locator('.language-switch:visible').getByRole('link', { name: '中文' }).click();
     await expect(page).toHaveURL(/(?<!en)\/p\/20260803\/$/);
   }
@@ -23,7 +23,7 @@ test('英文搜索只返回英文内容，订阅使用英文 Feed', async ({ pag
     expect(new URL(link, 'http://localhost').pathname).toMatch(/^\/en\//);
   }
   await page.goto('/en/follow/');
-  await expect(page.locator('[data-follow-page] [data-copy-feed]')).toHaveAttribute('data-feed-url', 'https://mantou-blog.pages.dev/en/index.xml');
+  await expect(page.locator('[data-follow-page] [data-copy-feed]')).toHaveAttribute('data-feed-url', 'https://blog.bymantou.com/en/index.xml');
   await expect(page.locator('[data-follow-page] [data-follow-form]')).toHaveCount(0);
   await expect(page.locator('[data-follow-page]')).toContainText('Chinese feed only');
 });
@@ -32,8 +32,8 @@ test('分页归档切换语言保留页码和 SEO 地址', async ({ page }) => {
   await page.goto('/posts/page/2/');
   await page.locator('.language-switch:visible').getByRole('link', { name: 'English' }).click();
   await expect(page).toHaveURL(/\/en\/posts\/page\/2\/$/);
-  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://mantou-blog.pages.dev/en/posts/page/2/');
-  await expect(page.locator('link[hreflang="zh-cn"]')).toHaveAttribute('href', 'https://mantou-blog.pages.dev/posts/page/2/');
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://blog.bymantou.com/en/posts/page/2/');
+  await expect(page.locator('link[hreflang="zh-cn"]')).toHaveAttribute('href', 'https://blog.bymantou.com/posts/page/2/');
 });
 
 test('英文主要页面有正确语言与单一标题，移动布局不溢出', async ({ page }) => {
