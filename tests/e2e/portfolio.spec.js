@@ -286,6 +286,12 @@ test('文章分享地址使用短英文路径且旧中文地址继续跳转', as
   );
 
   const oldPath = '/posts/2026-04-06-%E5%AF%B9%E5%AD%98%E5%82%A8%E6%9D%BF%E5%9D%97%E7%9A%84%E6%9B%B4%E8%BF%91%E4%B8%80%E6%AD%A5%E7%9A%84%E6%80%9D%E8%80%83/';
+  await page.route('https://blog.bymantou.com/**', route =>
+    route.fulfill({
+      status: 302,
+      headers: { location: route.request().url().replace('https://blog.bymantou.com', 'http://127.0.0.1:4174') },
+    }),
+  );
   await open(page, oldPath);
   await expect(page).toHaveURL(/\/p\/20260406\/$/);
 });

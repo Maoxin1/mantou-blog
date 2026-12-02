@@ -64,7 +64,15 @@ for (const [prefix, cancellation, project] of [['', '已放弃「主动投资系
     await expect(page.locator('.now-item')).toHaveCount(2);
     await expect(page.locator('.now-list')).not.toContainText(project);
     const routes = [`${prefix}/p/20260810/`];
-    if (!prefix) routes.push('/posts/2026-08-10-别再误解泡泡玛特了！/');
+    if (!prefix) {
+      routes.push('/posts/2026-08-10-别再误解泡泡玛特了！/');
+      await page.route('https://blog.bymantou.com/**', route =>
+        route.fulfill({
+          status: 302,
+          headers: { location: route.request().url().replace('https://blog.bymantou.com', 'http://127.0.0.1:4174') },
+        }),
+      );
+    }
     for (const route of routes) {
       await page.goto(route);
       await expect(page).toHaveURL(new RegExp(`${prefix}/p/20260810/$`));
