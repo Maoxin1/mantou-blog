@@ -110,7 +110,7 @@ test('未配置服务时提供真实邮件反馈，不展示点赞或评论计�
     const mail = new URL(await feedback.locator('a[href^="mailto:"]').getAttribute('href'));
     const title = await page.locator('h1').innerText();
     expect(mail.searchParams.get('subject')).toContain(title);
-    expect(mail.searchParams.get('body')).toContain(`https://mantou-blog.pages.dev${path}`);
+    expect(mail.searchParams.get('body')).toContain(`https://blog.bymantou.com${path}`);
     await expect(feedback.locator('button')).toHaveCount(0);
   }
   expect(network.some(url => url.includes('/lib/waline/') || url.includes('comments.example.test'))).toBe(false);

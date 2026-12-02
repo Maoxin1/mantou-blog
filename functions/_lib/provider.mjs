@@ -18,7 +18,7 @@ function counts(rows) {
 
 export async function readOverview(env, { fetcher = fetch, now = Date.now() } = {}) {
   if (!env.ANALYTICS_API_TOKEN || !/^[a-f0-9]{32}$/.test(env.ANALYTICS_ACCOUNT_ID || '') ||
-    !/^[a-f0-9]{32}$/.test(env.ANALYTICS_SITE_TAG || '') || env.ANALYTICS_HOST !== 'mantou-blog.pages.dev') {
+    !/^[a-f0-9]{32}$/.test(env.ANALYTICS_SITE_TAG || '') || env.ANALYTICS_HOST !== 'blog.bymantou.com') {
     throw new OverviewError('SETUP_REQUIRED', 503);
   }
   const periods = completePeriods(now);

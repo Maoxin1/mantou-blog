@@ -79,7 +79,7 @@ class TranslationOutputTests(unittest.TestCase):
         self.assertEqual(REVIEWED in notes[0]['text'], status == 'reviewed')
         self.assertEqual(STALE in notes[0]['text'], stale)
         self.assertEqual(notes[0]['links'], [{
-            'href': f'https://mantou-blog.pages.dev/p/{slug}/', 'lang': 'zh-cn',
+            'href': f'https://blog.bymantou.com/p/{slug}/', 'lang': 'zh-cn',
         }])
 
     def test_pages_label_review_state_and_source_freshness_independently(self):
@@ -96,7 +96,7 @@ class TranslationOutputTests(unittest.TestCase):
                         for item in feed.findall('./channel/item')}
         for slug, status, stale in self.cases:
             with self.subTest(status=status, stale=stale):
-                url = f'https://mantou-blog.pages.dev/en/p/{slug}/'
+                url = f'https://blog.bymantou.com/en/p/{slug}/'
                 self.assertIn(url, descriptions)
                 self.assert_disclosure(descriptions[url], slug, status, stale)
         chinese = ET.parse(self.public / 'index.xml')

@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 const fs = require('node:fs');
 const path = require('node:path');
 const fixture = {
-  site: 'mantou-blog.pages.dev',
+  site: 'blog.bymantou.com',
   periods: { current: { from: '2026-10-01T16:00:00Z', to: '2026-10-08T16:00:00Z' },
     previous: { from: '2026-09-24T16:00:00Z', to: '2026-10-01T16:00:00Z' }, timezone: 'Asia/Shanghai' },
   queriedAt: '2026-10-09T00:00:00Z',
@@ -29,7 +29,7 @@ test('TM-OVW-005 one-screen overview shows real-format metrics, complete dates a
   await expect(page.locator('#periods')).toContainText('2026-10-08');
   await expect(page.locator('#trend-table tbody tr')).toHaveCount(7);
   await expect(page.locator('#paths')).toContainText('/p/20260803/');
-  await expect(page.locator('#paths a')).toHaveAttribute('href', 'https://mantou-blog.pages.dev/p/20260803/');
+  await expect(page.locator('#paths a')).toHaveAttribute('href', 'https://blog.bymantou.com/p/20260803/');
   await expect(page.locator('#scope')).toContainText('已排除服务商标记的机器人');
   for (const selector of ['#paths li:first-child', '#sources li:first-child']) {
     const box = await page.locator(selector).boundingBox();
@@ -126,8 +126,8 @@ test('BUG-OVW-QA-005 independent app launch keeps data and article navigation on
   await page.goto(origin + '/admin/analytics/');
   await expect(page.locator('#pv')).toHaveText('26');
   await expect(page.locator('#app-entry')).toBeHidden();
-  await expect(page.getByRole('link', { name: '博客首页', exact: true })).toHaveAttribute('href', 'https://mantou-blog.pages.dev/');
-  await expect(page.locator('#paths a')).toHaveAttribute('href', 'https://mantou-blog.pages.dev/p/20260803/');
+  await expect(page.getByRole('link', { name: '博客首页', exact: true })).toHaveAttribute('href', 'https://blog.bymantou.com/');
+  await expect(page.locator('#paths a')).toHaveAttribute('href', 'https://blog.bymantou.com/p/20260803/');
   await page.getByText('添加到安卓手机桌面', { exact: true }).click();
   await expect(page.locator('#app-instructions')).toContainText('安装并创建快捷方式');
   const session = await context.newCDPSession(page);
@@ -137,7 +137,7 @@ test('BUG-OVW-QA-005 independent app launch keeps data and article navigation on
     const manifest = JSON.parse(parsed.data);
     const start = new URL(manifest.start_url, parsed.url);
     expect(start.href).toBe(origin + '/admin/analytics/');
-    expect(start.origin).not.toBe('https://mantou-blog.pages.dev');
+    expect(start.origin).not.toBe('https://blog.bymantou.com');
   } finally { await session.detach(); }
 });
 

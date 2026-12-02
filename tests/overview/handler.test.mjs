@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createOverviewHandler } from '../../functions/_lib/handler.mjs';
 import { OverviewError } from '../../functions/_lib/errors.mjs';
-const request = new Request('https://mantou-blog.pages.dev/admin/analytics/data');
+const request = new Request('https://blog.bymantou.com/admin/analytics/data');
 
 test('TM-OVW-007 authorization runs before data access or cache; private response is no-store', async () => {
   let reads = 0;
@@ -20,7 +20,7 @@ test('TM-OVW-006 repeated authorized reads share in-flight result; failure has n
   let finish;
   const pending = new Promise(resolve => { finish = resolve; });
   const handle = createOverviewHandler({ authorizeFn: async () => ({ email: 'owner@example.invalid' }),
-    clock: () => Date.parse('2026-10-09T00:00:00Z'), readFn: async () => { reads++; await pending; return { site: 'mantou-blog.pages.dev' }; } });
+    clock: () => Date.parse('2026-10-09T00:00:00Z'), readFn: async () => { reads++; await pending; return { site: 'blog.bymantou.com' }; } });
   const a = handle({ request, env: {} }), b = handle({ request, env: {} });
   await new Promise(resolve => setImmediate(resolve));
   finish();

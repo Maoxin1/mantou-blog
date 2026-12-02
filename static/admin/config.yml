@@ -7,8 +7,8 @@ backend:
   squash_merges: true
 
 publish_mode: editorial_workflow
-site_url: https://mantou-blog.pages.dev
-display_url: https://mantou-blog.pages.dev
+site_url: https://blog.bymantou.com
+display_url: https://blog.bymantou.com
 
 media_folder: "static/images/posts"
 public_folder: "/images/posts"

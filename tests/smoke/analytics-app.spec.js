@@ -5,7 +5,7 @@ test('独立网站数据应用版本、安装资源及本人登录边界正确',
   test.setTimeout(150_000);
   const origin = 'https://mantou-blog-data.pages.dev';
   const expected = process.env.SMOKE_EXPECTED_VERSION ? JSON.parse(process.env.SMOKE_EXPECTED_VERSION) :
-    await (await request.get('https://mantou-blog.pages.dev/version.json', { headers: { 'cache-control': 'no-cache' } })).json();
+    await (await request.get('https://blog.bymantou.com/version.json', { headers: { 'cache-control': 'no-cache' } })).json();
   await expect.poll(async () => {
     try {
       const response = await request.get(`${origin}/version.json?smoke=${Date.now()}`, { headers: { 'cache-control': 'no-cache' }, timeout: 10_000 });
