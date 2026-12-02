@@ -38,7 +38,7 @@ class DeploymentWorkflowSecurityTests(unittest.TestCase):
             config = json.loads(output.read_text(encoding='utf-8'))
             self.assertEqual((ROOT / 'deploy/analytics' / config['pages_build_output_dir']).resolve(),
                              ROOT / 'analytics-public')
-            self.assertEqual(config['vars']['ANALYTICS_HOST'], 'mantou-blog.pages.dev')
+            self.assertEqual(config['vars']['ANALYTICS_HOST'], 'blog.bymantou.com')
             self.assertEqual(set(config['vars']),
                              {'ANALYTICS_HOST', 'ANALYTICS_SITE_TAG', 'ANALYTICS_ACCOUNT_ID'})
 
@@ -68,7 +68,7 @@ class DeploymentWorkflowSecurityTests(unittest.TestCase):
         config = json.loads((config_dir / 'wrangler.jsonc').read_text(encoding='utf-8'))
         self.assertEqual(config['name'], 'mantou-blog-data')
         self.assertEqual((config_dir / config['pages_build_output_dir']).resolve(), ROOT / 'analytics-public')
-        self.assertEqual(config['env']['production']['vars']['ANALYTICS_HOST'], 'mantou-blog.pages.dev')
+        self.assertEqual(config['env']['production']['vars']['ANALYTICS_HOST'], 'blog.bymantou.com')
         for key in ('ANALYTICS_API_TOKEN', 'ACCESS_AUD', 'ACCESS_OWNER_EMAIL', 'ACCESS_TEAM_DOMAIN'):
             self.assertNotIn(key, config.get('vars', {}))
             self.assertNotIn(key, config['env']['production']['vars'])

@@ -14,7 +14,7 @@ hypothesis: "把计划、实际完成和恢复反馈放在同一个低负担入�
 constraints: "离线优先；规则调整需要明确记录；照片和个人记录不进入公开案例；不把记录工具当作诊断或体型预测。"
 decision: "保留本机模式，提供可选账号同步；用 Markdown、JSON 和照片 ZIP 支持复盘、备份与迁移。"
 outcome: "2.4.0 已上线：显式启用三日 A/B/C 持续阶段，保存场次目标快照，按自然周复盘；保留饮食恢复、餐照、睡眠 ZIP、备份与账号同步。"
-artifact_url: "https://mantou-training-offline.vercel.app/"
+artifact_url: "https://train.bymantou.com/"
 artifact_language: "zh-cn"
 artifact_label: "打开训练卡"
 source_url: "https://github.com/Maoxin1/mantou-training"
@@ -35,7 +35,7 @@ featured: false
 
 ## 从一次动作记录开始
 
-可以先[打开训练卡](https://mantou-training-offline.vercel.app/)，查看计划并记录实际组次、余力、动作状态和训练条件。首次联网准备完成、显示“可离线使用”后，可以离线查看、记录和导出。
+可以先[打开训练卡](https://train.bymantou.com/)，查看计划并记录实际组次、余力、动作状态和训练条件。首次联网准备完成、显示“可离线使用”后，可以离线查看、记录和导出。
 
 当前为三日 A/B/C 持续阶段。先查看完整动作表和器械说明，由本人确认后启用；发布代码不会直接改写真实账号的计划。调整后续目标时，先预览旧值、新值与理由，再确认保存，只作用于之后新建的场次；旧场次保留当时目标、动作版本和负重。自动评分与自动进阶建议尚未交付，不能把手动核对指南写成自动引擎。
 

@@ -1,5 +1,5 @@
 ---
-translation_source_hash: a58e4c5ccae6048fc502d6500bd0cd549e417fc42fc65064e1cdf62a2955297b
+translation_source_hash: d666e81597fcbcc9b1d9d3d51753f8ed1baf7004b8bcd14b8f281dbc313d794f
 title: "Training cards: keeping exercise, food, and recovery in one record"
 date: '2026-11-06'
 lastmod: '2026-11-10'
@@ -15,7 +15,7 @@ hypothesis: Keeping plans, actual activity, and recovery feedback in one low-fri
 constraints: Offline-first; changes follow explicit records; private photos and records stay out of this case; no diagnosis or physique prediction.
 decision: Keep a local-only mode with optional account sync, and use Markdown, JSON, and photo ZIP exports for review, backups, and migration.
 outcome: Version 2.4.0 is live with explicit activation of an ongoing A/B/C phase, session target snapshots, and calendar-week reviews. Food, recovery, photos, sleep ZIP import, backups, and account sync remain.
-artifact_url: https://mantou-training-offline.vercel.app/
+artifact_url: https://train.bymantou.com/
 artifact_language: zh-cn
 artifact_label: Open training cards
 source_url: https://github.com/Maoxin1/mantou-training
@@ -38,7 +38,7 @@ Training cards put these details in one place. Open the plan and record an exerc
 
 ## Start with one exercise
 
-[Open training cards](https://mantou-training-offline.vercel.app/) to view a plan and record actual sets, repetitions in reserve, exercise status, and conditions. After initial online preparation shows that offline use is ready, plans, records, and exports work offline.
+[Open training cards](https://train.bymantou.com/) to view a plan and record actual sets, repetitions in reserve, exercise status, and conditions. After initial online preparation shows that offline use is ready, plans, records, and exports work offline.
 
 The current plan is an ongoing three-day A/B/C phase. Review the exercises and equipment, then explicitly activate it; deployment does not rewrite the real account plan. Future target changes show old values, new values, and reasons before confirmation. Only newly created sessions use them; earlier sessions keep their targets, exercise versions, and loads. Automatic scoring and progression suggestions have not been delivered; the manual review guide is not an automated engine.
 

@@ -5,14 +5,14 @@
   "vars": {
     "ANALYTICS_ACCOUNT_ID": "60fce3c87fe0af3ac0a66d4b03594598",
     "ANALYTICS_SITE_TAG": "da1fce7c25cd43fd9d21a2c90104337c",
-    "ANALYTICS_HOST": "mantou-blog.pages.dev"
+    "ANALYTICS_HOST": "blog.bymantou.com"
   },
   "env": {
     "production": {
       "vars": {
         "ANALYTICS_ACCOUNT_ID": "60fce3c87fe0af3ac0a66d4b03594598",
         "ANALYTICS_SITE_TAG": "da1fce7c25cd43fd9d21a2c90104337c",
-        "ANALYTICS_HOST": "mantou-blog.pages.dev"
+        "ANALYTICS_HOST": "blog.bymantou.com"
       }
     }
   }

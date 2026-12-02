@@ -191,7 +191,7 @@ test('核心页面保留基础语义与 SEO 信息', async ({ page }) => {
     await expect(page.locator('main.main')).toBeVisible();
     await expect(page.locator('h1')).toHaveCount(1);
     await expect(page.locator('meta[name="description" i]')).toHaveAttribute('content', /\S+/);
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /^https:\/\/mantou-blog\.pages\.dev\//);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /^https:\/\/blog\.bymantou\.com\//);
   }
 });
 
@@ -282,7 +282,7 @@ test('文章分享地址使用短英文路径且旧中文地址继续跳转', as
   await expect(page.getByRole('heading', { name: '对存储板块的更近一步的思考', level: 1 })).toBeVisible();
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     'href',
-    'https://mantou-blog.pages.dev/p/20260406/',
+    'https://blog.bymantou.com/p/20260406/',
   );
 
   const oldPath = '/posts/2026-04-06-%E5%AF%B9%E5%AD%98%E5%82%A8%E6%9D%BF%E5%9D%97%E7%9A%84%E6%9B%B4%E8%BF%91%E4%B8%80%E6%AD%A5%E7%9A%84%E6%80%9D%E8%80%83/';
@@ -305,11 +305,11 @@ test('访客可以从首页一键打开关注入口并继续使用 RSS', async (
   await expect(emailForm.getByRole('button', { name: '关注' })).toBeVisible();
   await expect(dialog.getByRole('link', { name: /用 Inoreader 关注/ })).toHaveAttribute(
     'href',
-    /add_feed=.*mantou-blog\.pages\.dev.*index\.xml/,
+    /add_feed=.*blog\.bymantou\.com.*index\.xml/,
   );
   await expect(dialog.getByRole('button', { name: /复制 RSS 地址/ })).toHaveAttribute(
     'data-feed-url',
-    'https://mantou-blog.pages.dev/index.xml',
+    'https://blog.bymantou.com/index.xml',
   );
 
   await page.keyboard.press('Escape');

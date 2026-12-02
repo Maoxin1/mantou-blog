@@ -9,7 +9,7 @@ const now = Date.parse('2026-10-09T00:00:00Z');
 const { privateKey, publicKey } = await generateKeyPair('RS256');
 const options = { key: publicKey, now };
 function request(token) {
-  return new Request('https://mantou-blog.pages.dev/admin/analytics/data', { headers: token ? { 'Cf-Access-Jwt-Assertion': token } : {} });
+  return new Request('https://blog.bymantou.com/admin/analytics/data', { headers: token ? { 'Cf-Access-Jwt-Assertion': token } : {} });
 }
 async function token(overrides = {}) {
   return new SignJWT({ email: overrides.email || env.ACCESS_OWNER_EMAIL }).setProtectedHeader({ alg: 'RS256' })

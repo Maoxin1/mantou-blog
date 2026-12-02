@@ -90,7 +90,7 @@ class RedirectOutputTests(unittest.TestCase):
             posts.mkdir(parents=True)
             article = public / 'p/example/index.html'
             article.parent.mkdir(parents=True)
-            canonical = 'https://mantou-blog.pages.dev/p/example/'
+            canonical = 'https://blog.bymantou.com/p/example/'
             article.write_text(f'<link rel="canonical" href="{canonical}">', encoding='utf-8')
             (public / 'index.xml').write_text(f'<rss><link>{canonical}</link></rss>', encoding='utf-8')
             (posts / '2026-01-01-example.md').write_text(
