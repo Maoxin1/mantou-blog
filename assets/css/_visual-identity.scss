@@ -231,3 +231,25 @@
 .mantou-reading-shortcuts a { min-height: 44px; display: inline-flex; align-items: center; color: var(--site-muted); font-size: 12px; }
 .mantou-site .single.reading-post .single-title { text-wrap: balance; }
 .mantou-site #toc-static > summary { background: var(--mt-card); font-size: 15px; color: var(--site-ink); padding: 10px 16px; min-height: 44px; }
+
+/* Compact, article-local reading rhythm for the reviewed Project Sculpt follow-up. */
+.mantou-site .single.work-detail .content .diet-iteration {
+  margin-top: 24px;
+  > h2 { margin: 0 0 18px; font-size: 25px; line-height: 1.55; }
+  > h3 { margin: 24px 0 10px; font-size: 22px; line-height: 1.5; }
+  > p, > ul { margin: 0 0 13px; }
+  > ul { padding-left: 1.25em; }
+  > ul li { margin-bottom: 7px; }
+  > blockquote { margin: 15px 0; padding: 10px 14px; }
+  .diet-iteration__figure { margin: 12px 0 16px; }
+  .diet-iteration__figure img { display: block; width: 100%; height: auto; margin: 0; }
+  .diet-iteration__labels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; text-align: center; font-size: 12px; line-height: 1.6; color: var(--site-muted); margin-top: 3px; }
+  .diet-iteration__labels strong { display: block; font-size: 14px; color: var(--site-ink); }
+  figcaption { font-size: 12px; line-height: 1.6; color: var(--site-muted); text-align: center; margin-top: 8px; }
+}
+@media (max-width: 600px) {
+  .mantou-site .single.work-detail .content .diet-iteration {
+    > h2 { font-size: 22px; }
+    > h3 { font-size: 20px; margin-top: 22px; }
+  }
+}
