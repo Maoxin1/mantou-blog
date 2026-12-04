@@ -60,9 +60,9 @@ weight_milestones:
 - week: 29
   period: '09.19'
   label: Stage review
-translation_status: reviewed
+translation_status: machine
 translation_provider: Machine-assisted, edited against the Chinese source
-translation_source_hash: 80837178dbbc8af7e514bd8c47e56afd949abd33931907123471fd2e34e13e38
+translation_source_hash: 2402cad416e28c2f3bfe6d494648cb04888034723cf85317702218129192c2a6
 ---
 
 If you looked only at the result, this could easily be a story about how I lost weight. Looking back, though, what I want to keep is how I spent six months finding problems, changing rules, and gradually making a rough weight-loss plan fit my own life.
@@ -190,3 +190,24 @@ I am less interested in suddenly becoming an extraordinarily disciplined person.
 This time, it was my body. Next time, probably sleep.
 
 > **Making health the default is only a beginning.**
+
+## 2026.12.04 · From weight loss to long-term health: another iteration of my food routine
+
+The September review was not the end of my food routine. The weight-loss phase left me with a useful default: simple ingredients, predictable preparation, and no need to count every calorie in everyday life. But when the goal changes, the defaults deserve another look. I now care more about eating enough, eating a varied diet, and supporting everyday activity and training over the long term.
+
+I revisited a routine built mainly around chicken, eggs, sweet potatoes, and cabbage. It was inexpensive, convenient, and easy to repeat. Its potential limitations were a narrow range of food sources and possibly insufficient energy and some nutrients. I wanted to keep what worked without carrying those limitations into the next phase.
+
+The changes are fairly simple:
+
+- Expand breakfast from eggs and coffee to eggs, milk, oats, and a banana, while keeping the coffee.
+- Add rice and oats alongside sweet potatoes; add oily fish, tofu, and milk to the existing chicken and eggs.
+- Expand beyond cabbage to a variety of vegetables, add fruit, plain nuts, and olive oil, and keep an afternoon snack.
+- Keep predictable weekday meals and flexible weekends. Concentrate shopping in one channel where practical, check ingredients and nutrition labels before choosing repeat purchases, and use my existing air fryer and oven-safe dishes, adding foods in stages according to how they cook rather than buying a pile of new equipment.
+
+> **A simple diet should reduce the cost of making decisions, not the amount of nutrition I get.**
+
+I used AI to review the nutritional structure, examine product labels, and check the consistency of the meal plan. But labels are not the same as actual intake, and designing a plan is not the same as achieving a health outcome. The exact fish species, the calcium content of the tofu, and the nutritional totals of the entire plan still need checking. Cooking times also need testing with my own equipment.
+
+Next I intend to keep using the same feedback cycle: observe everyday energy, satiety, training, and recovery before deciding what to change. The results of this phase have not yet been verified. I do not want to present a plan as an outcome or my own meals as a prescription for everyone.
+
+Build routines that help me take better care of myself. This iteration is not about making a more complicated meal plan. It is about giving an already simple way of living a better chance of lasting.
