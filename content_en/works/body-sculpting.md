@@ -64,7 +64,7 @@ weight_milestones:
   label: Stage review
 translation_status: machine
 translation_provider: Machine-assisted, edited against the Chinese source
-translation_source_hash: f14ab68011619ab0adbdee8553159f4ad3e5be6770525c6aba4593b069e9696e
+translation_source_hash: 66b1d489e7a5b471cde884faa85988f484cd03655614f868de56a41e3873e4b1
 ---
 
 If you looked only at the result, this could easily be a story about how I lost weight. Looking back, though, what I want to keep is how I spent six months finding problems, changing rules, and gradually making a rough weight-loss plan fit my own life.
@@ -193,6 +193,8 @@ This time, it was my body. Next time, probably sleep.
 
 > **Making health the default is only a beginning.**
 
+<section class="diet-iteration">
+
 ## 2026.12.04 · From weight loss to long-term health: another iteration of my food routine
 
 ### An old answer may not fit a new question
@@ -205,9 +207,14 @@ I reviewed the structure of my diet. Its range of foods was relatively narrow, a
 
 ### Simple does not mean monotonous
 
-![An illustration comparing the original chicken, sweet potatoes, eggs and cabbage with a wider range including grains, milk, fish, tofu, nuts, fruit and vegetables](/images/identity/body-sculpting-diet-20261204.svg)
-
-*Illustration: retaining the original ingredients while expanding food sources; not a representation of portions or actual intake.*
+<figure class="diet-iteration__figure">
+  <img src="/images/identity/body-sculpting-diet-20261204.svg" alt="An illustration comparing the original chicken, sweet potatoes, eggs and cabbage with a wider range including grains, milk, fish, tofu, nuts, fruit and vegetables" width="752" height="330" decoding="async">
+  <div class="diet-iteration__labels">
+    <div><strong>Original routine</strong><span>Chicken, sweet potatoes, eggs, cabbage</span></div>
+    <div><strong>Revised routine</strong><span>Keep the basics; broaden food sources</span></div>
+  </div>
+  <figcaption>Illustration: retaining the original ingredients while expanding food sources; not a representation of portions or actual intake.</figcaption>
+</figure>
 
 Rather than replace the original meal plan, I added to it:
 
@@ -237,3 +244,5 @@ Next I will observe everyday energy, satiety, training, and recovery before deci
 When the goal changes, the defaults should change too.
 
 **Build routines that help me take better care of myself.**
+
+</section>

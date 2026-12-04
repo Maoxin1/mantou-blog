@@ -177,6 +177,8 @@ AI 当然不能替我训练，也不能替我吃饭，更不能替我承担错�
 
 > **让健康成为默认值，只是开始。**
 
+<section class="diet-iteration">
+
 ## 2026.12.04｜从减脂到长期健康：饮食系统的又一次迭代
 
 ### 旧答案不一定适合新问题
@@ -189,9 +191,14 @@ AI 当然不能替我训练，也不能替我吃饭，更不能替我承担错�
 
 ### 极简不等于单一
 
-![饮食结构对比：左侧保留鸡肉、红薯、鸡蛋和包菜，右侧增加谷物、奶类、鱼、豆腐、坚果、水果和多样蔬菜](/images/identity/body-sculpting-diet-20261204.svg)
-
-*示意图：保留原有食材，增加营养来源，不代表食物份量或实际摄入。*
+<figure class="diet-iteration__figure">
+  <img src="/images/identity/body-sculpting-diet-20261204.svg" alt="饮食结构对比：左侧保留鸡肉、红薯、鸡蛋和包菜，右侧增加谷物、奶类、鱼、豆腐、坚果、水果和多样蔬菜" width="752" height="330" decoding="async">
+  <div class="diet-iteration__labels">
+    <div><strong>原有饮食</strong><span>鸡肉、红薯、鸡蛋、包菜</span></div>
+    <div><strong>调整后的饮食</strong><span>保留原有食材，丰富营养来源</span></div>
+  </div>
+  <figcaption>示意图：保留原有食材，增加营养来源，不代表食物份量或实际摄入。</figcaption>
+</figure>
 
 我没有推翻原来的食谱，而是在它上面做加法：
 
@@ -221,3 +228,5 @@ AI 当然不能替我训练，也不能替我吃饭，更不能替我承担错�
 目标变了，默认值也应该改变。
 
 **用系统，善待自己。**
+
+</section>
