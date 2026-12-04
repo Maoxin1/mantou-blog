@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-label="Food variety before and after" width="800" height="380">
+<rect width="800" height="380" rx="22" fill="#fffaf1"/>
+<g stroke="#292824" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<g fill="#fffaf1"><ellipse cx="193" cy="67" rx="31" ry="35"/><ellipse cx="607" cy="67" rx="31" ry="35"/></g>
+<g fill="#292824" stroke="none"><circle cx="183" cy="67" r="3"/><circle cx="203" cy="67" r="3"/><circle cx="597" cy="67" r="3"/><circle cx="617" cy="67" r="3"/></g>
+<g fill="none"><path d="M193 102v44m0-32-48 31m48-31 48 31m-48 1-18 22m18-22 18 22"/><path d="M607 102v44m0-32-48 31m48-31 48 31m-48 1-18 22m18-22 18 22"/></g>
+<rect x="38" y="167" width="310" height="174" rx="16" fill="#eee1cf"/><rect x="452" y="167" width="310" height="174" rx="16" fill="#f0d4b9"/>
+<ellipse cx="193" cy="255" rx="129" ry="67" fill="#fffaf1"/><ellipse cx="607" cy="255" rx="129" ry="67" fill="#fffaf1"/>
+<!-- Original ingredients: chicken, sweet potato, egg, cabbage -->
+<path d="M95 237q12-32 62-22l34 20-14 33-61 2z" fill="#d6a578"/><path d="M119 229l43 17m-36-27 45 17" stroke="#a84e32" stroke-width="3"/>
+<rect x="209" y="215" width="37" height="32" rx="6" fill="#e29b51" transform="rotate(12 227 231)"/><rect x="248" y="227" width="33" height="30" rx="6" fill="#d38343"/>
+<ellipse cx="161" cy="281" rx="22" ry="16" fill="#fffaf1"/><circle cx="164" cy="281" r="10" fill="#ebbd57" stroke="none"/>
+<path d="M211 275q22-26 62-12-5 32-42 35-21-6-20-23z" fill="#9dab78"/><path d="M224 282l33-12" fill="none"/>
+<!-- Broader sources: original foods plus fish, tofu, grains, produce, milk and nuts -->
+<path d="M495 237q12-28 52-20l19 13-13 28-42 1z" fill="#d6a578"/><rect x="567" y="221" width="25" height="23" rx="4" fill="#df9450"/>
+<path d="M609 224q37-25 65 0l13-13v33l-13-11q-35 24-65-9z" fill="#8caaa7"/><circle cx="623" cy="225" r="2" fill="#292824"/>
+<rect x="692" y="220" width="28" height="28" rx="4" fill="#f4e5bd"/>
+<ellipse cx="537" cy="281" rx="19" ry="14" fill="#fffaf1"/><circle cx="537" cy="281" r="8" fill="#ebbd57" stroke="none"/>
+<path d="M571 277q12-22 32-12l17 20q-28 19-49-8z" fill="#9dab78"/>
+<circle cx="645" cy="278" r="16" fill="#c97149"/><path d="M645 262l4-7m-4 7 10-2" fill="none"/>
+<g fill="#b98453"><ellipse cx="680" cy="277" rx="7" ry="11" transform="rotate(25 680 277)"/><ellipse cx="698" cy="285" rx="7" ry="10" transform="rotate(-25 698 285)"/></g>
+<path d="M712 182h20l6 12v34h-32v-34z" fill="#fffaf1"/><path d="M706 199h32" stroke="#a84e32"/>
+<path d="M379 255h42m-13-13 13 13-13 13" fill="none" stroke="#a84e32" stroke-width="5"/>
+</g></svg>

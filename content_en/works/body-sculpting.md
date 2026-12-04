@@ -39,6 +39,8 @@ follow_ups:
   note: Publication led to sustained discussion among several community members, including shared food photos and
     personal experiences. Readers began bringing their own experiences into the conversation. This shows discussion
     and learning, but does not establish lasting behavioral change.
+- date: '2026-12-04'
+  note: Shifted the food routine from weight loss to long-term health. Meal-plan design and embedded shopping-list consistency were checked; food sources were expanded. Actual intake and outcomes remain unverified during the trial.
 reused_in:
 - title: X · Project Sculpt launch post
   url: https://x.com/mantouaoao/status/2101461974253264916?s=20
@@ -62,7 +64,7 @@ weight_milestones:
   label: Stage review
 translation_status: machine
 translation_provider: Machine-assisted, edited against the Chinese source
-translation_source_hash: 2402cad416e28c2f3bfe6d494648cb04888034723cf85317702218129192c2a6
+translation_source_hash: f14ab68011619ab0adbdee8553159f4ad3e5be6770525c6aba4593b069e9696e
 ---
 
 If you looked only at the result, this could easily be a story about how I lost weight. Looking back, though, what I want to keep is how I spent six months finding problems, changing rules, and gradually making a rough weight-loss plan fit my own life.
@@ -193,21 +195,45 @@ This time, it was my body. Next time, probably sleep.
 
 ## 2026.12.04 · From weight loss to long-term health: another iteration of my food routine
 
-The September review was not the end of my food routine. The weight-loss phase left me with a useful default: simple ingredients, predictable preparation, and no need to count every calorie in everyday life. But when the goal changes, the defaults deserve another look. I now care more about eating enough, eating a varied diet, and supporting everyday activity and training over the long term.
+### An old answer may not fit a new question
 
-I revisited a routine built mainly around chicken, eggs, sweet potatoes, and cabbage. It was inexpensive, convenient, and easy to repeat. Its potential limitations were a narrow range of food sources and possibly insufficient energy and some nutrients. I wanted to keep what worked without carrying those limitations into the next phase.
+After the September review, I did not immediately replace my food routine. Chicken, eggs, sweet potatoes, and cabbage were still familiar ingredients. They were inexpensive and convenient, and I did not have to count calories or decide what to eat afresh every day.
 
-The changes are fairly simple:
+But losing weight is no longer my first priority. If I keep the same rules, might something that worked during weight loss become a new constraint?
 
-- Expand breakfast from eggs and coffee to eggs, milk, oats, and a banana, while keeping the coffee.
-- Add rice and oats alongside sweet potatoes; add oily fish, tofu, and milk to the existing chicken and eggs.
-- Expand beyond cabbage to a variety of vegetables, add fruit, plain nuts, and olive oil, and keep an afternoon snack.
-- Keep predictable weekday meals and flexible weekends. Concentrate shopping in one channel where practical, check ingredients and nutrition labels before choosing repeat purchases, and use my existing air fryer and oven-safe dishes, adding foods in stages according to how they cook rather than buying a pile of new equipment.
+I reviewed the structure of my diet. Its range of foods was relatively narrow, and energy, calcium, and some fatty acid intakes might be insufficient. This is not a diagnosis of nutritional deficiency. It is a reminder that past weight-loss results cannot establish whether today's diet fits my needs.
+
+### Simple does not mean monotonous
+
+![An illustration comparing the original chicken, sweet potatoes, eggs and cabbage with a wider range including grains, milk, fish, tofu, nuts, fruit and vegetables](/images/identity/body-sculpting-diet-20261204.svg)
+
+*Illustration: retaining the original ingredients while expanding food sources; not a representation of portions or actual intake.*
+
+Rather than replace the original meal plan, I added to it:
+
+- **Breakfast:** add milk, oats, and a banana to eggs and coffee for more sources of energy, protein, and fiber.
+- **Staple foods:** keep sweet potatoes and add rice and oats, without assuming less carbohydrate is always better.
+- **Protein:** keep chicken and eggs and add oily fish, tofu, and milk to broaden sources of protein, fatty acids, and calcium.
+- **Vegetables, fats, and snacks:** add a variety of vegetables, plain nuts, fruit, and olive oil for more sources of fiber and unsaturated fats, and keep an afternoon snack.
 
 > **A simple diet should reduce the cost of making decisions, not the amount of nutrition I get.**
 
-I used AI to review the nutritional structure, examine product labels, and check the consistency of the meal plan. But labels are not the same as actual intake, and designing a plan is not the same as achieving a health outcome. The exact fish species, the calcium content of the tofu, and the nutritional totals of the entire plan still need checking. Cooking times also need testing with my own equipment.
+### Taking the plan out of the spreadsheet
 
-Next I intend to keep using the same feedback cycle: observe everyday energy, satiety, training, and recovery before deciding what to change. The results of this phase have not yet been verified. I do not want to present a plan as an outcome or my own meals as a prescription for everyone.
+Writing a meal plan does not solve the problem by itself. Can I find the ingredients when I go shopping? Will I actually want to spend time preparing them when I get home?
 
-Build routines that help me take better care of myself. This iteration is not about making a more complicated meal plan. It is about giving an already simple way of living a better chance of lasting.
+This time I used AI to review the nutritional structure, then checked supermarket product descriptions and ingredient labels one by one. For example, firm tofu is not necessarily high in calcium, and a fish's retail name does not establish its species. Missing information should remain marked as unverified rather than being filled in with a seemingly precise number.
+
+I aim to concentrate shopping in one channel and identify candidates for repeat purchases, keep predictable weekday meals and flexible weekends, and use my existing air fryer and oven-safe dishes. Foods can be added in stages according to their cooking needs, while staples and other foods that need different cooking conditions are prepared separately.
+
+I want more variety in my food, not more complexity in my life.
+
+### Run it before evaluating it
+
+So far, the meal plan, some product-label checks, and a consistency review of the formal menu and its embedded shopping list have been completed. But labels are not actual intake, and plans are not outcomes. The exact fish species, tofu calcium content, nutritional totals, and cooking parameters still need verification.
+
+Next I will observe everyday energy, satiety, training, and recovery before deciding what to change. This phase remains a trial. I do not want to announce success after a day or two, or treat my own meals as a prescription for everyone.
+
+When the goal changes, the defaults should change too.
+
+**Build routines that help me take better care of myself.**
