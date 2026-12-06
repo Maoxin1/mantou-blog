@@ -1,5 +1,5 @@
 const $ = selector => document.querySelector(selector);
-const BLOG_ORIGIN = 'https://mantou-blog.pages.dev';
+const BLOG_ORIGIN = 'https://blog.bymantou.com';
 const APP_ORIGIN = 'https://mantou-blog-data.pages.dev';
 const number = new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 1 });
 const date = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit' });
@@ -51,7 +51,7 @@ function chart(rows) {
   $('#trend-table tbody').replaceChildren(...rows.map(row => { const tr = document.createElement('tr'); for (const value of [row.date, number.format(row.pv), number.format(row.visits)]) { const td = document.createElement('td'); td.textContent = value; tr.append(td); } return tr; }));
 }
 function render(data) {
-  if (data.site !== 'mantou-blog.pages.dev' || !data.metrics?.pv || !data.metrics?.visits || !Array.isArray(data.trend) || data.trend.length !== 7 ||
+  if (data.site !== 'blog.bymantou.com' || !data.metrics?.pv || !data.metrics?.visits || !Array.isArray(data.trend) || data.trend.length !== 7 ||
     !Array.isArray(data.paths) || !Array.isArray(data.sources) || !data.periods?.current || !data.periods?.previous) throw new Error('INVALID_DATA');
   const range = period => `${date.format(new Date(period.from))} 至 ${date.format(new Date(Date.parse(period.to) - 1))}`;
   const periodText = `本期 ${range(data.periods.current)} · 上期 ${range(data.periods.previous)} · 北京时间，不含今天`;

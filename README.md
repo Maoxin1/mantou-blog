@@ -4,7 +4,7 @@
 
 双语内容维护、首页选择、两种语言的订阅与本人可见的流量后台，见[双语与统计手册](docs/bilingual-site.md)。历史文章的机器初译会在英文页面明确标注。
 
-线上站点：https://mantou-blog.pages.dev/
+线上站点：https://blog.bymantou.com/
 
 ## 本地验证
 

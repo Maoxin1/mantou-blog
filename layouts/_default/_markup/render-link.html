@@ -1,6 +1,6 @@
 {{- $target := .Destination -}}
 {{- $url := urls.Parse $target -}}
-{{- if and (eq .Page.Language.Lang "en") (or (not $url.Host) (eq $url.Host "mantou-blog.pages.dev")) -}}
+{{- if and (eq .Page.Language.Lang "en") (or (not $url.Host) (eq $url.Host "blog.bymantou.com") (eq $url.Host "mantou-blog.pages.dev")) -}}
   {{- $path := $url.Path -}}
   {{- if and (hasPrefix $path "/") (not (hasPrefix $path "/en/")) -}}
     {{- $matched := false -}}
