@@ -21,7 +21,7 @@ constraints: No accounts, cloud sync, or complicated settings. Keep a single pag
 decision: Align the installation entry and Cloudflare route, make automated tests reproduce production routing,
   and retest on a real phone.
 outcome: V1 added installation and offline use. V2 uses reading and thinking minutes, exercise status, and journaling status for current-week totals, 1080 × 1536 PNG export, and limited customization.
-artifact_url: https://mantou-checklist.pages.dev/editor
+artifact_url: https://dca.bymantou.com/editor
 artifact_language: zh-cn
 source_url: https://github.com/Maoxin1/mantou-checklist
 evidence: V1 passed five checks on a real Android phone. Production browser checks on October 5, 2026 covered
@@ -56,7 +56,7 @@ disclosure: public
 featured: true
 translation_status: reviewed
 translation_provider: Machine-assisted, edited against the Chinese source
-translation_source_hash: 1f7d5469378dbd7ce72974276b3dc731881bde44ff5de227b6d90c958731285f
+translation_source_hash: e123f6f577863c8ec56c1f24d4314a6e2f09c69ae236c83d6497642a8aa7a1e9
 ---
 
 ## November 10, 2026: current entries and data boundaries
@@ -93,7 +93,7 @@ The key decision was to align the PWA installation entry, launch URL, and offlin
 - A live 1080 × 1536 checklist preview;
 - PNG downloads, JSON backups, and offline use.
 
-You can [open the editor](https://mantou-checklist.pages.dev/editor) or find the source, tests, and instructions in the [GitHub repository](https://github.com/Maoxin1/mantou-checklist). The tool's interface is in Chinese.
+You can [open the editor](https://dca.bymantou.com/editor) or find the source, tests, and instructions in the [GitHub repository](https://github.com/Maoxin1/mantou-checklist). The tool's interface is in Chinese.
 
 For V1, automated checks covered the launch entry, standalone mode, autosave, backup restoration, image dimensions, and offline downloads. I then tested each item on a real Android phone:
 

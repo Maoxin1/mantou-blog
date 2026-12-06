@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mantou-blog.pages.dev/sitemap.xml
+Sitemap: https://blog.bymantou.com/sitemap.xml

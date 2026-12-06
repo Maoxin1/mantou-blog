@@ -1,5 +1,5 @@
 title = "mantou の blog"
-baseURL = "https://mantou-blog.pages.dev/"
+baseURL = "https://blog.bymantou.com/"
 languageCode = "zh-cn"
 defaultContentLanguage = "zh-cn"
 defaultContentLanguageInSubdir = false

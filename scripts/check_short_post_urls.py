@@ -81,7 +81,7 @@ def main() -> int:
             continue
 
         html = output.read_text(encoding="utf-8")
-        canonical = f'https://mantou-blog.pages.dev/p/{slug}/'
+        canonical = f'https://blog.bymantou.com/p/{slug}/'
         parser = CanonicalParser()
         parser.feed(html)
         if parser.canonical != canonical:
@@ -104,7 +104,7 @@ def main() -> int:
         issues.append("public/index.xml: RSS feed is missing")
     else:
         feed = feed_path.read_text(encoding="utf-8")
-        post_links = re.findall(r"<link>(https://mantou-blog\.pages\.dev/[^<]+)</link>", feed)
+        post_links = re.findall(r"<link>(https://blog\.bymantou\.com/[^<]+)</link>", feed)
         long_links = [link for link in post_links if "/posts/" in link]
         if long_links:
             issues.append(f"public/index.xml: contains {len(long_links)} legacy post links")

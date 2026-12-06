@@ -12,7 +12,7 @@ module.exports = defineConfig({
     ['html', { outputFolder: 'playwright-report-smoke', open: 'never' }],
   ],
   use: {
-    baseURL: process.env.SMOKE_BASE_URL || 'https://mantou-blog.pages.dev',
+    baseURL: process.env.SMOKE_BASE_URL || 'https://blog.bymantou.com',
     ...devices['Desktop Chrome'],
     launchOptions: process.env.MANTOU_CHROMIUM_PATH ? {
       executablePath: process.env.MANTOU_CHROMIUM_PATH,

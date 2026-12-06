@@ -24,7 +24,7 @@ test('TM-002 characterization: empty serverURL builds article and mail without W
       const url = new URL((mail[1] || mail[2] || mail[3]).replace(/&amp;/g, '&'));
       assert.ok(url.pathname, 'Mail recipient is present');
       assert.ok(url.searchParams.get('subject'), 'Mail subject is present');
-      assert.ok(url.searchParams.get('body').includes(`https://mantou-blog.pages.dev${route}`), route);
+      assert.ok(url.searchParams.get('body').includes(`https://blog.bymantou.com${route}`), route);
     }
   } finally {
     rmSync(destination, { recursive: true, force: true });

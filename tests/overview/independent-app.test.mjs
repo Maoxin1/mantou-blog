@@ -16,8 +16,8 @@ test('BUG-OVW-QA-005 installation entry does not sit inside the already-installe
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'static/analytics-app.webmanifest'), 'utf8'));
   assert.equal(new URL(manifest.start_url, url).href, url.href, 'the independent app icon must start on the overview');
   assert.equal(manifest.display, 'standalone');
-  assert.match(html, /href="https:\/\/mantou-blog\.pages\.dev\/admin\/"/);
-  assert.match(html, /href="https:\/\/mantou-blog\.pages\.dev\/"/);
+  assert.match(html, /href="https:\/\/blog\.bymantou\.com\/admin\/"/);
+  assert.match(html, /href="https:\/\/blog\.bymantou\.com\/"/);
 });
 
 function fixture(t) {

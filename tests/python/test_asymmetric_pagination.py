@@ -64,7 +64,7 @@ class AsymmetricPaginationTests(unittest.TestCase):
             self.assertEqual([f'/en/categories/{category}/'] * 2, switches)
             self.assertFalse(any(tag == 'link' and attrs.get('hreflang') == 'en' for tag, attrs in links))
             self.assertTrue(any(attrs.get('rel') == 'canonical' and attrs.get('href') ==
-                                f'https://mantou-blog.pages.dev/categories/{category}/page/3/' for _, attrs in links))
+                                f'https://blog.bymantou.com/categories/{category}/page/3/' for _, attrs in links))
             # Verify every language switch/hreflang generated anywhere, not only the fixture page.
             for output in public.rglob('*.html'):
                 for tag, attrs in Links(output.read_text(encoding='utf-8')).elements:
@@ -76,4 +76,4 @@ class AsymmetricPaginationTests(unittest.TestCase):
                     self.assertTrue(target.is_file(), f'{output.relative_to(public)} -> {attrs["href"]}')
             matching = Links((public / f'en/categories/{category}/page/2/index.html').read_text(encoding='utf-8')).elements
             self.assertTrue(any(attrs.get('hreflang') == 'zh-cn' and attrs.get('href') ==
-                                f'https://mantou-blog.pages.dev/categories/{category}/page/2/' for _, attrs in matching))
+                                f'https://blog.bymantou.com/categories/{category}/page/2/' for _, attrs in matching))
