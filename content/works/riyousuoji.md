@@ -9,13 +9,13 @@ problem: "每天在群里打卡，还要翻聊天记录才知道自己坚持了�
 decision: "每天只设一项核心行动，另外两项加分。把最近 28 天放到一张可以保存的战报上。"
 evidence: "日期、缓冲和记录同步逻辑已通过自动化测试。"
 limitations: "群友真机上的微信长按保存、邮箱收信和两台设备同步仍待试用验收。"
-artifact_url: "https://mantou-dingtou-v3.xmiao2343.chatgpt.site/"
+artifact_url: "https://checkin.bymantou.com/"
 source_url: "https://github.com/Maoxin1/dingtou-checkin-v3"
 disclosure: "public"
 featured: false
 ---
 
-[打开日有所积](https://mantou-dingtou-v3.xmiao2343.chatgpt.site/)
+[打开日有所积](https://checkin.bymantou.com/)
 
 每天打卡时，点一下「核心必做」，今天的记录就存好了。有额外收获，可以勾选加分项，或写一句想带走的启发。
 
