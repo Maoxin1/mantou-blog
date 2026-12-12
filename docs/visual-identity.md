@@ -29,3 +29,6 @@
 本地 agent-browser 的守护进程因环境禁止绑定 socket 无法启动，实际截图及交互验收改用 Playwright Chromium。完整浏览器套件还包含外部 CMS CDN 和线上旧地址跳转，合并必须等待 PR 的完整 Validate 成功；不移除测试或降低发布门槛。可用 `MANTOU_CHROMIUM_PATH=/path/to/chromium npm run test:e2e` 指定本地浏览器，CI 继续使用锁定的 Playwright 浏览器。
 
 用户已明确授权部署和合并。通过独立 PR 合并到 main 后，现有 Validate / Deploy Pages 自动发布；发布流程与权限不作修改。
+
+
+2026-12-12 定投插画试用：在首页独立定投入口和中文 /dca/ 首屏使用《与时间同行·时间》沙漏图（comic-bitcoin-time-v1-240.webp）。该图为定投专属的圆头小人衍生插画，保留橙色围巾、发梢与署名；不改变既有 P1 标准、首页翻书主图、正文插画及行情图标。网页版本仅裁减上方留白、等比缩放及 WebP 编码。深色主题保留暖纸插画作为独立嵌图。
