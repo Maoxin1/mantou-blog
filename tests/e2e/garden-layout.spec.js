@@ -153,3 +153,24 @@ test('旧固定样式缓存不会覆盖新版身份样式', async ({ page }) => 
   expect(await page.locator('#header-desktop').evaluate(element => getComputedStyle(element).position)).toBe('sticky');
   await expectNoOverflow(page, 'garden with a stale previous-release CSS cache');
 });
+
+for (const width of [390, 1440]) {
+  test(`DCA time illustration loads at ${width}px in both themes`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 844 });
+    const asset = '/images/identity/comic-bitcoin-time-v1-240.webp';
+    for (const [route, selector] of [['/', '[data-home-dca] .mantou-dca-art'], ['/dca/', '#mantou-dca-c .hero-picture']]) {
+      const response = await page.goto(route);
+      expect(response.status()).toBe(200);
+      const art = page.locator(selector);
+      await art.scrollIntoViewIfNeeded();
+      await expect(art).toHaveAttribute('src', asset);
+      await expect.poll(() => art.evaluate(el => el.complete && el.naturalWidth === 240 && el.naturalHeight === 243)).toBe(true);
+      for (const theme of ['light', 'dark']) {
+        await page.evaluate(value => document.body.setAttribute('theme', value), theme);
+        await expect(art).toBeVisible();
+        await expectNoOverflow(page, `${route} ${width}px ${theme}`);
+      }
+      if (route === '/') await expect(page.locator('[data-home-dca] .home-action')).toHaveAttribute('href', '/dca/');
+    }
+  });
+}

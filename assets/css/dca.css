@@ -272,3 +272,6 @@ body[theme=dark] #mantou-dca-c .bitcoin-icon{filter:invert(1)}
   #mantou-dca-c .price-screen .market-performance strong{font-size:20px}
 }
 @media(max-width:350px){#mantou-dca-c .market-performance strong{font-size:20px}}
+
+/* Keep the illustration's warm paper as a deliberate inset in either theme. */
+#mantou-dca-c .hero-picture.dca-time-art{border-radius:6px}

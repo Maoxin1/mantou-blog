@@ -253,3 +253,13 @@
     > h3 { font-size: 20px; margin-top: 22px; }
   }
 }
+
+// DCA illustration: keep the existing action and text columns, including on mobile.
+.mantou-home [data-home-dca] { grid-template-columns: 175px minmax(0, 1fr) 100px 44px; }
+.mantou-home [data-home-dca] .mantou-dca-art { display: block; width: 100%; height: auto; border-radius: 6px; }
+@media only screen and (max-width: 760px) {
+  .mantou-home [data-home-dca] { grid-template-columns: minmax(0, 1fr) 72px 44px; }
+}
+@media only screen and (max-width: 350px) {
+  .mantou-home [data-home-dca] { grid-template-columns: minmax(0, 1fr) 60px 44px; }
+}
