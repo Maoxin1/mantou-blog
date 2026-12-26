@@ -71,7 +71,7 @@ test('未手写摘要的文章输出自身内容摘要，而非站点通用文�
 
 test('纯图片文章保留编辑摘要与有意义的替代文本', async ({ page }) => {
   await page.goto('/p/20260825/', { waitUntil: 'domcontentloaded' });
-  await expect(page.locator('meta[name="description" i]')).toHaveAttribute('content', /以赛亚书 41:10/);
+  await expect(page.locator('meta[name="description" i]')).toHaveAttribute('content', '经文摘录，配以耶稣在人群中与一位行人同行的插画。');
   await expect(page.locator('.single .content img')).toHaveAttribute('alt', /耶稣在人群中/);
 });
 
