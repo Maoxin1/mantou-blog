@@ -1,15 +1,13 @@
 ---
-title: '"Do not be afraid, for I am with you" — Isaiah 41:10'
+title: '"Do not be afraid, for I am with you"'
 date: 2026-08-25
-description: A line from Isaiah 41:10, paired with an illustration of Jesus walking beside another person in a crowd.
+description: A quotation paired with an illustration of Jesus walking beside another person in a crowd.
 slug: 20260825
 categories:
 - essays
 translation_status: reviewed
 translation_provider: Edited against the Chinese original
-translation_source_hash: e79035644a57345d0657c261cd9da4d5c1d7ab000a8d4bfd9136733aecd5b557
+translation_source_hash: f24b9c9b11682036a9c831ade42d9c6f9d4fb2673864120dc2d0436d19b5c944
 ---
 
 ![An illustration of Jesus walking beside another person in a crowd.](/images/posts/1000106879.jpg)
-
-Title quotation: [Isaiah 41:10](https://www.jw.org/en/library/bible/study-bible/books/isaiah/41/#v23041010), *New World Translation of the Holy Scriptures (Study Edition)*, jw.org.
