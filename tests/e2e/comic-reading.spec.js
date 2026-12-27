@@ -61,7 +61,9 @@ for (const [prefix, cancellation, project] of [['', '已放弃「主动投资系
   test(`${prefix || '/'} 投资系统退出当前方向但历史文章仍可访问`, async ({ page }) => {
     await page.goto(`${prefix}/now/`);
     await expect(page.locator('.section-intro__content')).toContainText(cancellation);
-    await expect(page.locator('.now-item')).toHaveCount(2);
+    await expect(page.locator('.now-item')).toHaveCount(1);
+    await expect(page.locator('.now-item h2')).toContainText(prefix ? 'Daily routine experiment' : '作息重构实验');
+    await expect(page.locator('.now-list')).not.toContainText(/Codex Agents|_manuel/i);
     await expect(page.locator('.now-list')).not.toContainText(project);
     const routes = [`${prefix}/p/20260810/`];
     if (!prefix) {

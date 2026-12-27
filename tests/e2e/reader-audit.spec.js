@@ -58,7 +58,7 @@ for (const prefix of ['', '/en']) {
     const item = updates.filter({ has: page.locator(`a[href="${prefix}/works/mantou-checklist-pwa/"]`) });
     const agent = updates.filter({ has: page.locator(`a[href="${prefix}/works/codex-agents/"]`) });
     await expect(agent.locator(':scope > time')).toHaveAttribute('datetime', '2026-09-14');
-    await expect(agent.locator('[data-work-updated] time')).toHaveAttribute('datetime', '2026-11-06');
+    await expect(agent.locator('[data-work-updated] time')).toHaveAttribute('datetime', '2026-12-13');
     await expect(item.locator(':scope > time')).toHaveAttribute('datetime', '2026-08-31');
     await expect(item.locator('[data-work-updated] time')).toHaveAttribute('datetime', '2026-11-10');
     await expect(item.locator('[data-work-updated]')).toContainText(english ? 'Updated' : '更新于');

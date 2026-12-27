@@ -56,7 +56,10 @@ test('作品集使用作品自身摘要引导读者进入公开案例', async ({
   const index = page.locator('[data-works-index]');
   await expect(index).toContainText('七月的一次眩晕');
   await expect(index).toContainText('真实手机断网启动失败后');
-  await expect(index).toContainText('具体任务表现仍需继续记录');
+  const agent = index.locator('a[href="/works/codex-agents/"]');
+  await expect(agent).toContainText('实验已结束');
+  await expect(agent).toContainText('短提示词和完整角色都得了 19/24 分');
+  await expect(index.locator('a[href="/works/mantou-training/"]')).toContainText('已上线 · 可离线记录');
 
   const firstCase = index.locator('.work-card__link').first();
   await expect(firstCase).toHaveAttribute('href', /\/works\/[^/]+\/$/);
