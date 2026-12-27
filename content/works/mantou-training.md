@@ -1,31 +1,33 @@
 ---
 title: "训练卡：把训练、饮食与恢复留在同一份记录里"
 date: "2026-11-06"
-lastmod: "2026-11-10"
+lastmod: "2026-12-27"
 description: "离线优先的个人训练 PWA，记录动作、饮食与恢复，导出复盘和备份；需要时可开启邮箱登录与跨设备同步。"
 home_title: "训练、饮食与恢复，一起记录"
-home_status: "2.4.0 已上线 · 三日持续阶段"
+home_status: "已上线 · 可离线记录"
 home_summary: "查看计划，记录实际完成情况，再把反馈和照片导出复盘。账号同步可以按需要开启。"
 list_summary: "从记录一次动作开始，把饮食、恢复和照片放进复盘；数据冲突、备份恢复与记录保护同样是工具的一部分。"
 work_type: "tools"
-stage: "2.4.0 · 已上线，核心实机验收通过"
+stage: "已上线 · 可离线记录"
 problem: "清单能记录今天有没有训练，却不能留下动作组次、训练条件，以及饮食和恢复的具体反馈。"
 hypothesis: "把计划、实际完成和恢复反馈放在同一个低负担入口，再保留可导出的记录，有助于后续检查和调整。"
 constraints: "离线优先；规则调整需要明确记录；照片和个人记录不进入公开案例；不把记录工具当作诊断或体型预测。"
 decision: "保留本机模式，提供可选账号同步；用 Markdown、JSON 和照片 ZIP 支持复盘、备份与迁移。"
-outcome: "2.4.0 已上线：显式启用三日 A/B/C 持续阶段，保存场次目标快照，按自然周复盘；保留饮食恢复、餐照、睡眠 ZIP、备份与账号同步。"
+outcome: "可离线记录训练，保留每场的目标，按周导出复盘。"
 artifact_url: "https://train.bymantou.com/"
 artifact_language: "zh-cn"
 artifact_label: "打开训练卡"
 source_url: "https://github.com/Maoxin1/mantou-training"
 source_label: "源码与自部署说明"
-evidence: "2.4.0 发布 PR #8 与主分支 CI 通过，104 项模块测试及6个浏览器流程通过。本人确认双端更新保留旧记录与餐照、新阶段跨端同步及手机离线重开通过；首场实机建场与动作记录仍待真实训练核对。"
-limitations: "软件验收不证明训练效果、实际负重或30分钟执行时长。首场真实训练仍待核对；自动评分、自动进阶建议和手表自动连接尚未交付。"
-next_step: "随首场真实训练核对建场与动作记录，再按自然周回顾执行、恢复和饮食；仅调整有实际证据需要改变的内容。"
+evidence: "12 月 27 日核对，正式页面与源码均为 2.6.1。12 月 21 日的构建通过了 130 项模块测试和浏览器检查。"
+limitations: "本次核对覆盖软件版本与测试记录。训练效果需要结合实际使用判断。"
+next_step: "按周复盘。记录或恢复数据遇到具体问题时，再调整工具。"
 disclosure: "public"
 privacy_reviewed: true
 featured: false
 ---
+
+正在用哪个版本，看[训练卡](https://train.bymantou.com/)页脚。GitHub 上可以查到[源码版本](https://github.com/Maoxin1/mantou-training/blob/main/package.json)和[本次测试结果](https://github.com/Maoxin1/mantou-training/actions/runs/50737576677)。下文的版本号保留在各自的发布记录里。
 
 ## 它解决什么问题
 
@@ -57,12 +59,12 @@ featured: false
 
 此前的 2.3.7 已加入手动调整的预览确认和冲突拦截，2.3.8 加入三星睡眠 ZIP 批量去重。2.4.0 保留这些能力及餐照、备份、账号同步与离线记录。
 
-[主分支 CI](https://github.com/Maoxin1/mantou-training/actions/runs/42750777434)与隔离跨版回归通过；本人已确认两端更新后旧记录与餐照保留、新阶段同步可见，以及手机断网重开保留新计划。首场实际建场和动作记录随真实训练核对，不为验收虚构训练记录。
+[主分支 CI](https://github.com/Maoxin1/mantou-training/actions/runs/42750777434)与隔离跨版回归通过；本人已确认两端更新后旧记录与餐照保留、新阶段同步可见，以及手机断网重开保留新计划。
 
 ## 历史：2.3.6 的记录保护与恢复
 
 11 月 6 日的源码更新重点是记录保护与备份恢复：读取本机记录或账号缓存失败时暂停写入，保留原始副本；照片备份按容量和数量分卷，完整 ZIP 恢复同时读取照片与文字；同动作组次冲突的处理也增加了回归检查。
 
-对应提交的[GitHub 测试工作流](https://github.com/Maoxin1/mantou-training/actions/runs/42151322312)已通过。具体变化见[更新记录](https://github.com/Maoxin1/mantou-training/blob/main/CHANGELOG.md)。这是当时 2.3.6 的源码检查范围；当前上线与实机验收状态见上方 2.4.0 记录。
+对应提交的[GitHub 测试工作流](https://github.com/Maoxin1/mantou-training/actions/runs/42151322312)已通过。具体变化见[更新记录](https://github.com/Maoxin1/mantou-training/blob/main/CHANGELOG.md)。这是当时 2.3.6 的源码检查范围；2.4.0 的验收结果见上方记录。
 
 这个工具能帮助留下事实，训练是否合适、恢复是否足够，仍需要结合真实反馈判断。公开案例只介绍通用功能，不包含个人训练备份、照片或健康数据。
