@@ -82,7 +82,7 @@ def main() -> int:
         require_text(
             "works index",
             pages["works index"],
-            ('data-works-index', 'body-sculpting', 'mantou-checklist-pwa', 'codex-agents', '具体任务表现仍需继续记录'),
+            ('data-works-index', 'body-sculpting', 'mantou-checklist-pwa', 'codex-agents', '实验已结束', '短提示词和完整角色都得了 19/24 分', '约 4 倍的输入量', '已上线 · 可离线记录'),
             issues,
         )
     if "PWA work" in pages:
