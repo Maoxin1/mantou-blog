@@ -1,14 +1,14 @@
 ---
-home_status: "Two everyday entry points · New behavior on trial"
-home_title: "Understand goals, check judgments, clarify requests"
-home_summary: "manuel helps me understand goals, check judgments, and take a next step; mantou helps me clarify requests. The new behavior still needs evidence from use."
+home_status: "Experiment closed"
+home_title: "Why I went back to a short prompt"
+home_summary: "The short prompt and the full role each scored 19/24. The role used about four times as many input tokens."
 title: Four recurring tasks, packaged as installable Codex agents
 date: '2026-09-14'
-lastmod: "2026-11-06"
+lastmod: "2026-12-13"
 description: A Codex agent package that grew from four recurring tasks into two everyday entry points, manuel and mantou, with specialist roles available separately.
-list_summary: "Two default entry points and optional specialist roles. Earlier versions have seen repeated use; the new integration still needs real-task evaluation."
+list_summary: "The short prompt and the full role each scored 19/24. The role used about four times as many input tokens."
 work_type: methodology
-stage: "Current source defaults to two entry points · Historical release v0.1.1"
+stage: "Development frozen · December 13, 2026"
 problem: Repeated complex tasks relied on ad hoc prompts, making task boundaries, evidence standards, and updates
   difficult to keep consistent.
 hypothesis: Narrowly scoped agents, supplied with installation, validation, and release procedures, could reduce
@@ -17,15 +17,14 @@ constraints: No private notes, holdings, or copyrighted source material; no secu
   configuration checks do not establish task quality.
 decision: Split the work into four agents, package their TOML configurations with documentation and support files,
   and verify delivery with a PowerShell installer and regression tests.
-outcome: Released codex-agents v0.1.1 with four agents. Installation can be tested in an isolated directory without
-  changing the actual Codex directory.
+outcome: "The short prompt and the full role each scored 19/24. The role used about four times as many input tokens."
 artifact_url: https://github.com/Maoxin1/codex-agents/releases/tag/v0.1.1
 artifact_label: Historical release v0.1.1
 source_url: https://github.com/Maoxin1/codex-agents
 source_label: Current source and installation
-evidence: Version 0.1.1 is released, with repository and isolated installation checks documented. On 2026-10-24, I confirmed repeated use by colleagues and friends for prompts and reasoning checks; independently checkable task records are not yet available.
-limitations: Earlier use and validation do not establish the new integration's effectiveness. Personal understanding, the five-book methods, and the research workflow still need real evaluation. A compatible Codex environment, PowerShell, and model access are required.
-next_step: "Record goal confirmation, judgments, output problems, and manual corrections in real tasks using the two everyday entry points, then decide what to change."
+evidence: "I compared three approaches on 12 anonymized tasks. The full role alone changed my next action on one task. My threshold was four."
+limitations: "This small comparison covers my own single-turn tasks and one model."
+next_step: "I kept the prompts and results for reference and stopped routine maintenance."
 disclosure: public
 privacy_reviewed: true
 featured: true
@@ -36,8 +35,14 @@ follow_ups:
   note: Colleagues and friends have used the agents repeatedly for prompts and reasoning checks; specific task performance still needs documenting.
 translation_status: reviewed
 translation_provider: Machine-assisted, edited against the Chinese source
-translation_source_hash: 06ea919f24312e57e20dae4bad5e6eaa6a5973907f49fb1ddaa0750a4df371f9
+translation_source_hash: 1dba7475e33b5bd05109fa3cad34c2d18a194e956b641b2089812e3851a16653
 ---
+
+## December 13, 2026 · Why I stopped
+
+I tried three approaches on 12 questions from my own work. Asking directly scored 15/24. A short prompt and the full `_manuel` role each scored 19/24. The full role used about four times as many input tokens, including cached tokens.
+
+I went back to the short prompt. The [comparison and reusable prompt](https://github.com/Maoxin1/codex-agents#readme) are available in the repository. The notes below describe earlier versions.
 
 ## November 6, 2026: two default entry points
 
@@ -45,9 +50,9 @@ The [current source and installation guide](https://github.com/Maoxin1/codex-age
 
 The default installer installs both, along with the five-book method materials used by manuel. The earlier book-specific advisers remain available as compatibility entry points, and fact-checking and investment research are optional specialist roles. Use `-All` to install all eight roles. A default update does not automatically remove roles already installed.
 
-As of this update, the latest formal GitHub Release is still the [historical v0.1.1 package](https://github.com/Maoxin1/codex-agents/releases/tag/v0.1.1). Follow the current source README to try the new behavior. The release package, current source, and results in real tasks each need to be checked separately.
+As of this update, the latest formal GitHub Release is still the [historical v0.1.1 package](https://github.com/Maoxin1/codex-agents/releases/tag/v0.1.1). The release package, current source, and results in real tasks each need to be checked separately.
 
-On November 3, the Chinese case recorded the expansion to eight agents. This update changes the default entry points. The four-agent and v0.1.1 descriptions below remain records of the earlier stage. The new integration and research workflow are on trial; earlier installation checks and answer records do not establish their effectiveness. See the [verification status](https://github.com/Maoxin1/codex-agents/blob/main/docs/verification-status.md).
+On November 3, the Chinese case recorded the expansion to eight agents. This update changes the default entry points. The four-agent and v0.1.1 descriptions below remain records of the earlier stage. The integration and research workflow were on trial then; earlier installation checks and answer records do not establish their effectiveness. See the [verification status](https://github.com/Maoxin1/codex-agents/blob/main/docs/verification-status.md).
 
 ## What you can use it for
 
@@ -108,11 +113,3 @@ Both repository validation and isolated installation from the release archive pa
 - Fact-checking and investment research still require checking sources; an agent's name is no guarantee of reliability.
 - `_invest` supports research and review only. It cannot trade automatically.
 - The official custom-agent format may evolve, so compatibility needs ongoing attention.
-
-## What comes next
-
-This stage turned prompts I often use into a configuration package that can be installed, checked, and updated. Installation checks are documented; performance in real tasks still needs more evidence.
-
-Next I will document specific tasks, output problems, and manual corrections from existing use, then use those records to decide what to change.
-
-For the platform mechanism and configuration boundaries, refer to the [official Codex documentation](https://learn.chatgpt.com/docs/agent-configuration/subagents).

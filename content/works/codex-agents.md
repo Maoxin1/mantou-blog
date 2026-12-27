@@ -1,26 +1,26 @@
 ---
-home_status: "两个日常入口 · 新版试用中"
-home_title: "理解目标、检查判断，把需求说清楚"
-home_summary: "manuel 帮我理解目标、检查判断并迈出下一步；mantou 帮我把需求说清楚。新版的实际效果还需要继续记录。"
+home_status: "实验已结束"
+home_title: "为什么我又用回了短提示词"
+home_summary: "短提示词和完整角色都得了 19/24 分。完整角色用了约 4 倍的输入量。"
 title: "把四类重复判断整理成可安装的 Codex Agents"
 date: "2026-09-14"
-lastmod: "2026-11-06"
+lastmod: "2026-12-13"
 description: "从四类重复判断出发，逐步整理成以 manuel 和 mantou 为日常入口、专项角色按需安装的 Codex 自定义 Agent 包。"
-list_summary: "默认两个日常入口，另有可选专项角色。旧版已有重复使用，新版整合后的具体任务表现仍需继续记录。"
+list_summary: "短提示词和完整角色都得了 19/24 分。完整角色用了约 4 倍的输入量。"
 work_type: "methodology"
-stage: "源码默认两个入口 · 历史发布包 v0.1.1"
+stage: "2026-12-13 已冻结开发"
 problem: "高频复杂任务长期依赖临时提示词，行为边界、证据标准和更新方式难以保持一致。"
 hypothesis: "如果把四类任务分别定义为窄职责 Agent，并补齐安装、验证与发布流程，就能降低重复配置成本，同时保留清晰的安全边界。"
 constraints: "不包含私人笔记、持仓或受版权保护的原始资料；不替用户执行证券交易；不把静态配置验证等同于真实任务质量。"
 decision: "按任务拆分四个独立 Agent，以 TOML 配置、配套说明和共享支持文件组成安装包，并用 PowerShell 安装器和回归测试验证交付物。"
-outcome: "发布 codex-agents v0.1.1，可安装四个职责明确的 Agent，并能在不改动真实 Codex 目录的情况下验证安装结果。"
+outcome: "短提示词和完整角色都得了 19/24 分。完整角色用了约 4 倍的输入量。"
 artifact_url: "https://github.com/Maoxin1/codex-agents/releases/tag/v0.1.1"
 artifact_label: "历史发布包 v0.1.1"
 source_url: "https://github.com/Maoxin1/codex-agents"
 source_label: "当前源码与安装说明"
-evidence: "v0.1.1 已发布，仓库与隔离安装验证有记录。2026-10-24 补记：同事和朋友已重复使用，用来改善提示词、发现话术和思路中的漏洞；使用情况由我确认，尚未整理成可独立核对的任务记录。"
-limitations: "旧版使用与验证记录不证明新版整合后的效果；新版个人理解、五书方法与调研流程仍待真实评估。使用者需要兼容的 Codex 环境、PowerShell 和可用模型权限。"
-next_step: "记录两个日常入口在真实任务中的目标确认、判断、输出问题和人工修正，再决定需要改什么。"
+evidence: "我用 12 道匿名题比较三种问法。只有完整角色能改变下一步行动的题有 1 道，低于事先定下的 4 道。"
+limitations: "这次对照只覆盖我自己的 12 个单轮任务和一个模型。"
+next_step: "保留提示词和对照结果供查阅，停止日常维护。"
 disclosure: "public"
 privacy_reviewed: true
 featured: true
@@ -31,15 +31,21 @@ follow_ups:
     note: "同事和朋友已重复使用，主要用于提示词优化和话术、思路检查；具体任务表现仍需继续记录。"
 ---
 
+## 2026 年 12 月 13 日，我停掉了这个实验
+
+我把自己遇到的 12 个问题改写成匿名题。直接提问得了 15 分，加一段短提示词和加载完整的 `_manuel` 角色都得了 19 分，满分 24 分。算上缓存，完整角色的输入量约为短提示词方案的 4 倍。
+
+我又用回了短提示词。[对照结果和可以直接复制的提示词](https://github.com/Maoxin1/codex-agents#readme)留在仓库里。下面保留当时的设计和验证记录。
+
 ## 2026-11-06：默认两个日常入口
 
 [当前源码与安装说明](https://github.com/Maoxin1/codex-agents#readme)把日常使用收敛到两个入口：`_manuel` 帮助理解目标、检查判断并迈出下一步；`_mantou` 帮助把需求说清楚。
 
 运行默认安装器会安装这两个入口，以及 manuel 所需的五本书方法资料。研究方法、用户选择、改变过程和研究落地等旧书籍顾问仍保留为兼容入口；事实核验与投资研究也可按需安装。使用 `-All` 才安装全部八个角色，默认更新不会自动删除已经安装的旧角色。
 
-截至这次同步，GitHub 最新正式 Release 仍为[历史发布包 v0.1.1](https://github.com/Maoxin1/codex-agents/releases/tag/v0.1.1)。要试用两个入口的新行为，请按当前源码 README 安装。旧发布包、当前源码和真实任务中的效果，是三件需要分别核对的事。
+截至这次同步，GitHub 最新正式 Release 仍为[历史发布包 v0.1.1](https://github.com/Maoxin1/codex-agents/releases/tag/v0.1.1)。旧发布包、当前源码和真实任务中的效果，是三件需要分别核对的事。
 
-11 月 3 日，本案例曾补记源码扩展到八位 Agent；这次调整的是默认使用入口。下方四位 Agent 与 v0.1.1 的说明保留为早期阶段记录。新版整合和调研流程仍在试用，已有的安装检查与旧版回答记录不能证明新版效果，具体范围见[验证状态](https://github.com/Maoxin1/codex-agents/blob/main/docs/verification-status.md)。
+11 月 3 日，本案例曾补记源码扩展到八位 Agent；这次调整的是默认使用入口。下方四位 Agent 与 v0.1.1 的说明保留为早期阶段记录。新版整合和调研流程当时还在试用，已有的安装检查与旧版回答记录不能证明新版效果，具体范围见[验证状态](https://github.com/Maoxin1/codex-agents/blob/main/docs/verification-status.md)。
 
 ## 它可以用来做什么
 
@@ -100,11 +106,3 @@ Codex 官方文档允许通过独立 TOML 文件定义个人或项目级自定�
 - 事实核验和投资研究仍需要检查来源，不能把 Agent 名称当作可信度保证；
 - `_invest` 只支持研究与审计，不提供自动交易能力；
 - 官方自定义 Agent 格式仍可能演进，仓库需要持续跟踪兼容性。
-
-## 复盘与下一步
-
-这一阶段，我把常用的提示词整理成了可以安装、检查和更新的配置包。安装验证已经有记录，实际任务中的表现还需要继续积累。
-
-接下来先记录已有使用中的具体任务、输出问题和人工修正，再根据这些记录决定需要改什么。
-
-关于自定义 Agent 的平台机制和配置边界，以 [Codex 官方文档](https://learn.chatgpt.com/docs/agent-configuration/subagents)为准。

@@ -1,34 +1,36 @@
 ---
-translation_source_hash: d666e81597fcbcc9b1d9d3d51753f8ed1baf7004b8bcd14b8f281dbc313d794f
+translation_source_hash: 09e12c7173a571738b84e6efd5d88ba1a8ae3b9726f8e4105a02eaefef10f5f1
 title: "Training cards: keeping exercise, food, and recovery in one record"
 date: '2026-11-06'
-lastmod: '2026-11-10'
+lastmod: "2026-12-27"
 description: An offline-first personal training PWA for exercises, food, and recovery, with review exports, backups, and optional email login and cross-device sync.
 home_title: "Record training, food, and recovery together"
-home_status: "2.4.0 live · Ongoing three-day phase"
+home_status: "Live · Offline recording available"
 home_summary: View a plan, record what happened, then export feedback and photos for review. Account sync is optional.
 list_summary: Start with one exercise and bring food, recovery, and photos into the review. Conflict handling, backup restoration, and record protection are part of the tool too.
 work_type: tools
-stage: "2.4.0 live · Core device acceptance passed"
+stage: "Live · Offline recording available"
 problem: Checklist records whether training happened, but not exercise sets, conditions, or detailed food and recovery feedback.
 hypothesis: Keeping plans, actual activity, and recovery feedback in one low-friction tool, with exportable records, can support later review and adjustment.
 constraints: Offline-first; changes follow explicit records; private photos and records stay out of this case; no diagnosis or physique prediction.
 decision: Keep a local-only mode with optional account sync, and use Markdown, JSON, and photo ZIP exports for review, backups, and migration.
-outcome: Version 2.4.0 is live with explicit activation of an ongoing A/B/C phase, session target snapshots, and calendar-week reviews. Food, recovery, photos, sleep ZIP import, backups, and account sync remain.
+outcome: "Record workouts offline, keep session targets and export weekly reviews."
 artifact_url: https://train.bymantou.com/
 artifact_language: zh-cn
 artifact_label: Open training cards
 source_url: https://github.com/Maoxin1/mantou-training
 source_label: Source and self-hosting guide
-evidence: Release PR 8 and main CI passed, with 104 module tests and six browser flows. The owner confirmed two-device upgrades retaining records and photos, phase sync, and offline reopening on the phone. First real session creation and exercise entry remain pending actual training.
-limitations: Software acceptance does not establish training benefits, working loads, or a 30-minute session. The first real session still needs checking. Automatic scoring, progression suggestions, and automatic watch connections are not delivered.
-next_step: Check session creation and exercise entries during the first real workout, then review execution, recovery, and food by calendar week. Change only what actual evidence supports.
+evidence: "On December 27, the live page and the source both showed 2.6.1. The December 21 build passed 130 module tests and the browser checks."
+limitations: "These checks cover software behavior. Training outcomes depend on actual use."
+next_step: "Review the records each week. Change the tool only when recording or recovery causes a concrete problem."
 disclosure: public
 privacy_reviewed: true
 featured: false
 translation_status: reviewed
 translation_provider: Machine-assisted, edited against the Chinese source
 ---
+
+Check the footer of the [live app](https://train.bymantou.com/) for the running version. The [source version](https://github.com/Maoxin1/mantou-training/blob/main/package.json) and [test results](https://github.com/Maoxin1/mantou-training/actions/runs/50737576677) are on GitHub. The entries below record specific releases.
 
 ## The problem it addresses
 
@@ -60,12 +62,12 @@ Offline changes upload when the app is open and online; background sync after cl
 
 Version 2.3.7 added manual adjustment previews, confirmation, and conflict blocking; 2.3.8 added batch duplicate checks for Samsung sleep ZIPs. Version 2.4.0 retains these along with photos, backups, account sync, and offline records.
 
-[Main CI](https://github.com/Maoxin1/mantou-training/actions/runs/42750777434) and isolated cross-version regression passed. The owner confirmed retained records and photos on both upgraded devices, phase visibility across devices, and the new plan after reopening the phone offline. First real session creation and exercise entry will be checked during actual training, without inventing workout records for a test.
+[Main CI](https://github.com/Maoxin1/mantou-training/actions/runs/42750777434) and isolated cross-version regression passed. The owner confirmed retained records and photos on both upgraded devices, phase visibility across devices, and the new plan after reopening the phone offline.
 
 ## History: record protection and recovery in 2.3.6
 
 The November 6 source update focuses on record protection and backup restoration. Failed reads of local records or account caches pause writes and preserve an original copy. Photo backups split by size and count; full ZIP restoration reads both photos and text. Regression checks also cover repeated resolution of same-exercise set conflicts.
 
-The [GitHub test workflow](https://github.com/Maoxin1/mantou-training/actions/runs/42151322312) passed for this commit. See the [changelog](https://github.com/Maoxin1/mantou-training/blob/main/CHANGELOG.md) for details. These describe the checks for 2.3.6 at that time. Current production and device acceptance are recorded above under 2.4.0.
+The [GitHub test workflow](https://github.com/Maoxin1/mantou-training/actions/runs/42151322312) passed for this commit. See the [changelog](https://github.com/Maoxin1/mantou-training/blob/main/CHANGELOG.md) for details. These describe the checks for 2.3.6 at that time. The checks for 2.4.0 are recorded above.
 
 The tool helps preserve facts. Whether training is suitable and recovery is sufficient still requires real feedback. This public case describes general features and includes no private training backups, photos, or health data.
